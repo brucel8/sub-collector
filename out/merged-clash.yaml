@@ -1,209 +1,209 @@
-# merged by sub_merge.py at 2026-12-10 11:31
+# merged by sub_merge.py at 2026-12-11 12:18
 mixed-port: 7890
 allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - {name: "VMESS-64ms-005", server: "67.220.85.46", port: 18000, type: "vmess", udp: true, tls: false, uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe", alterId: 0, cipher: "auto", network: "tcp"}
-  - {name: "🇺🇸US_3|171KB/s|A004-260618", type: "vmess", server: "38.107.226.5", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, tls: true, servername: "xmfhlpy.com"}
-  - {name: "@SylphNet | 1405-09-19 #56", type: "vless", server: "159.89.87.21", port: 28190, uuid: "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e", udp: true, tls: true, servername: "aws.amazon.com", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno"}}
-  - {name: "VMESS-134ms-020", server: "23.162.200.198", port: 18000, type: "vmess", udp: true, tls: false, servername: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe", alterId: 0, cipher: "auto", network: "tcp"}
-  - {name: "BIN ✓ verified 10.12 11:13 UTC · HY2 1", type: "hysteria2", server: "185.234.22.156", port: 443, password: "P86Kja5EZ2oFXpuUepCaYJWeqQPdaJ8Zq6j51zft", udp: true, sni: "185.234.22.156.nip.io", obfs: "salamander", obfs-password: "3EdZSDlFup5xPw5X7CpgZe4S"}
-  - {name: "VLESS-81ms-008", type: "vless", server: "185.95.231.156", port: 443, uuid: "1f8cf47a-b66a-4916-979f-26edfcf44eea", udp: true, tls: true, servername: "www.apple.com", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To", short-id: "a3a578ab"}}
-  - {name: "ProxyRift 489", type: "hysteria2", server: "66.70.179.198", port: 8446, password: "capadm0121188a:mF0JwWCUwwH2iVUJLhUfDL20", udp: true, sni: "vpn.local", skip-cert-verify: true, obfs: "salamander", obfs-password: "B50trH7TnbvvBsqf"}
-  - {name: "سرور رایگان و پرسرعت: v2rayvpno@", type: "vmess", server: "38.91.107.49", port: 18000, uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe", alterId: 0, cipher: "auto", udp: true}
-  - {name: "VLESS-103ms-011", type: "vless", server: "38.91.101.135", port: 52014, uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3", udp: true, tls: true, servername: "cloudflare.com", flow: "xtls-rprx-vision", client-fingerprint: "edge", reality-opts: {public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", short-id: "d4b7e8c1a9f2b3e5"}}
-  - {name: "@FarazV2ray", type: "vmess", server: "38.110.1.246", port: 18000, uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe", alterId: 0, cipher: "auto", udp: true}
-  - {name: "VLESS-99ms-010", type: "vless", server: "45.135.235.255", port: 443, uuid: "fc8c97f4-2864-4ded-9c16-c0393c49831a", udp: true, tls: true, servername: "worker3.hefil40378.workers.dev", client-fingerprint: "firefox", network: "ws", ws-opts: {path: "/FVY1GD1e5FxKmN08", headers: {Host: "worker3.hefil40378.workers.dev"}}}
-  - {name: "vmess-1957196933", server: "162.251.61.46", port: 1270, type: "vmess", udp: true, tls: true, skip-cert-verify: false, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", network: "tcp"}
-  - {name: "vless-2070516893", server: "66.163.113.9", port: 443, type: "vless", udp: true, tls: true, skip-cert-verify: true, servername: "kuruish.org", uuid: "03fcc618-b93d-6796-6aed-8a38c975d581", network: "tcp"}
-  - {name: "🇺🇸240031 | ⚡️Telegram = t.me/SOSkeyNET", type: "vmess", server: "38.128.66.212", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, tls: true, servername: "xmfhlpy.com"}
-  - {name: "FREE-CA-au-db073b", type: "trojan", server: "216.152.147.93", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "connectingpeoplewithgreatjobs.com"}
-  - {name: "FREE-US-au-652b48", type: "trojan", server: "170.101.101.19", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "learn.explorecreativejobsandenhanceyourcareerportfolio.com"}
-  - {name: "vless-1827153006", server: "67.220.73.204", port: 16016, type: "vless", udp: true, tls: true, servername: "www.apple.com", uuid: "814bd064-544d-4255-a070-5705c03f6da9", flow: "xtls-rprx-vision", network: "tcp", reality-opts: {public-key: "k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0", short-id: "48050fab"}, client-fingerprint: "chrome"}
-  - {name: "FREE-US-au-c3f311", type: "trojan", server: "216.152.155.59", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "api.nextjobopportunityandclaimyouridealrole.com"}
-  - {name: "🇺🇸US_13_@Surfboardv2ray", type: "vmess", server: "38.91.107.84", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, tls: true, servername: "xmfhlpy.com"}
-  - {name: "@fastkanfig", type: "trojan", server: "170.101.101.53", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "www.explorecreativejobsandenhanceyourcareerportfolio.com"}
-  - {name: "FREE-US-au-745f50", type: "trojan", server: "216.152.155.23", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "courses.nextjobopportunityandclaimyouridealrole.com"}
-  - {name: "vmess-1958678636", server: "162.251.62.44", port: 1270, type: "vmess", udp: true, tls: true, skip-cert-verify: false, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", network: "tcp"}
-  - {name: "FREE-CA-au-baa780", type: "trojan", server: "216.152.147.48", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "courses.connectingpeoplewithgreatjobs.com"}
-  - {name: "VMESS-146ms-029", server: "162.251.62.31", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", network: "tcp"}
-  - {name: "VLESS-129ms-018", type: "vless", server: "149.40.57.135", port: 52014, uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3", udp: true, tls: true, servername: "cloudflare.com", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", short-id: "d4b7e8c1a9f2b3e5"}}
-  - {name: "VLESS-145ms-027", type: "vless", server: "38.91.106.247", port: 52014, uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3", udp: true, tls: true, servername: "cloudflare.com", flow: "xtls-rprx-vision", client-fingerprint: "random", reality-opts: {public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", short-id: "d4b7e8c1a9f2b3e5"}}
-  - {name: "🔵@chillguy_vpn", type: "vmess", server: "216.106.182.225", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, tls: true, servername: "xmfhlpy.com"}
-  - {name: "FREE-US-au-d30e2e", type: "trojan", server: "170.101.101.67", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "courses.explorecreativejobsandenhanceyourcareerportfolio.com"}
-  - {name: "🇺🇸US_3_@Surfboardv2ray", type: "vmess", server: "66.163.125.51", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, tls: true, servername: "xmfhlpy.com"}
-  - {name: "FREE-US-au-0a1d69", type: "trojan", server: "216.152.156.49", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "cdn.healthcarejobshubenhancemedicalprofessionalskillstoday.com"}
-  - {name: "vless-1827152587", server: "67.220.73.204", port: 18662, type: "vless", udp: true, tls: true, servername: "www.apple.com", uuid: "814bd064-544d-4255-a070-5705c03f6da9", flow: "xtls-rprx-vision", network: "tcp", reality-opts: {public-key: "k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0", short-id: "48050fab"}, client-fingerprint: "chrome"}
-  - {name: "VLESS-3686ms-318", type: "vless", server: "5.34.178.120", port: 443, uuid: "23b848b7-93e5-4d96-b36d-ed704912e5b7", udp: true, tls: true, servername: "www.cloudflare.com", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "4RaNuv9yehmcfpdzvRxCWWzEWERWzZSIHqcgg3l35Cw", short-id: "e16bbf1a5bee2321"}}
-  - {name: "🇺🇸US_30_@Surfboardv2ray", type: "vmess", server: "167.88.63.47", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, tls: true, servername: "xmfhlpy.com"}
-  - {name: "🇺🇸US_4_@Surfboardv2ray", type: "vmess", server: "38.22.17.89", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, tls: true, servername: "xmfhlpy.com"}
-  - {name: "🇺🇸US_1_@Surfboardv2ray", type: "vmess", server: "172.111.36.137", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, tls: true, servername: "xmfhlpy.com"}
-  - {name: "VLESS-234ms-043", type: "vless", server: "154.40.137.87", port: 443, uuid: "48b0e993-c3a4-4f7e-a771-36c64095fb0e", udp: true, tls: true, servername: "www.apple.com", flow: "xtls-rprx-vision", client-fingerprint: "firefox", reality-opts: {public-key: "6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng", short-id: "93923204863bd5bd"}}
-  - {name: "@SylphNet | 1405-09-19 #195", type: "vmess", server: "169.197.142.22", port: 18000, uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe", alterId: 0, cipher: "auto", udp: true}
-  - {name: "VMESS-240ms-044", server: "84.17.41.2", port: 18000, type: "vmess", udp: true, tls: false, uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe", alterId: 0, cipher: "auto", network: "tcp"}
-  - {name: "ProxyRift 1608", type: "vless", server: "206.223.233.65", port: 443, uuid: "c8cd6460-ca0d-4d73-875b-abf6e7cf436e", udp: true, tls: true, servername: "mild-wolf.nyc.boxd.sh", client-fingerprint: "chrome", network: "ws", ws-opts: {path: "/api", headers: {Host: "mild-wolf.nyc.boxd.sh"}}}
-  - {name: "VLESS-265ms-047", type: "vless", server: "95.182.89.112", port: 443, uuid: "5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92", udp: true, tls: true, servername: "mcus.67resserv67.info", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "kIHkTkaKAznnPmIJvJsyyNmGQTWGC4_PctHYIhOmN24", short-id: "29455a3a790acbd0"}}
-  - {name: "@SylphNet | 1405-09-19 #13", type: "vless", server: "57.129.131.200", port: 4443, uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872", udp: true, servername: "57.129.131.200"}
-  - {name: "VMESS-577ms-169", server: "62.60.217.179", port: 8889, type: "vmess", udp: true, tls: false, uuid: "27848739-7e62-4138-9fd3-938a63964b6b", alterId: 0, cipher: "auto", network: "tcp"}
-  - {name: "ProxyRift 1856", type: "vmess", server: "38.84.201.53", port: 32080, uuid: "2d8f4b86-93e5-449d-834e-fd026ad38579", alterId: 0, cipher: "auto", udp: true, network: "ws", ws-opts: {path: "/QQqun-737805443"}}
-  - {name: "hysteria2-2062910528", server: "172.87.24.53", port: 8443, type: "hysteria2", skip-cert-verify: true, sni: "hy2k2p.local", password: "fce629d692a7b1ad71a17dae29d8b3c6"}
-  - {name: "@SylphNet | 1405-09-19 #33", type: "hysteria2", server: "47.89.232.46", port: 8443, password: "4afd4e1b1b0edd429b10d800a1cf64a7", udp: true, sni: "hysteria2.local", skip-cert-verify: true}
-  - {name: "FREE-US-au-d82b83", type: "trojan", server: "167.88.61.175", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "blog.browseseniorrolesandenhanceyourcareertoday.com"}
-  - {name: "@SylphNet | 1405-09-19 #69", type: "vless", server: "18.144.176.31", port: 443, uuid: "8251213a-d8d8-4386-990e-eb278943292d", udp: true, tls: true, servername: "www.amd.com", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o", short-id: "99d2b87fbd"}, network: "raw"}
-  - {name: "FREE-US-au-f6fd97", type: "trojan", server: "167.88.61.85", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "resources.browseseniorrolesandenhanceyourcareertoday.com"}
-  - {name: "FREE-US-au-e73608", type: "trojan", server: "167.88.61.193", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "browseseniorrolesandenhanceyourcareertoday.com"}
-  - {name: "FREE-US-au-a27e6a", type: "trojan", server: "167.88.61.198", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "cdn.browseseniorrolesandenhanceyourcareertoday.com"}
+  - {name: "🇺🇸 153 - US - VMess - 48111", type: "vmess", server: "129.146.143.80", port: 48111, uuid: "d4603cc2-e0ee-4651-83f5-1db5b7168177", alterId: 0, cipher: "auto", udp: true, network: "raw"}
+  - {name: "ProxyRift 376", server: "23.150.152.65", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 1711", server: "38.84.201.53", port: 32080, type: "vmess", udp: true, uuid: "2d8f4b86-93e5-449d-834e-fd026ad38579", alterId: 0, cipher: "auto", network: "ws", ws-opts: {path: "/QQqun-737805443"}}
+  - {name: "By EbraSha 🦈", type: "vmess", server: "169.197.142.22", port: 18000, uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe", alterId: 0, cipher: "auto", udp: true}
+  - {name: "🇺🇸 65 - US - VMess/WS - 20244", type: "vmess", server: "154.9.249.77", port: 20244, uuid: "b085d8e6-42c1-4d24-9d88-f55ec5b68842", alterId: 0, cipher: "auto", udp: true, network: "ws", ws-opts: {path: "/b085d8e6", headers: {Host: "154.9.249.77"}}}
+  - {name: "ProxyRift 1535", server: "154.92.9.65", port: 443, type: "vless", udp: true, tls: true, servername: "xy1011.sf001.de5.net", uuid: "c7790e5a-dbc3-4b05-8d4b-7745aef4c067", network: "ws", ws-opts: {path: "/?ed=2560", headers: {Host: "xy1011.sf001.de5.net"}}, client-fingerprint: "randomized"}
   - {name: "FREE-US-au-915d05", type: "trojan", server: "167.88.61.20", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "api.browseseniorrolesandenhanceyourcareertoday.com"}
-  - {name: "ProxyRift 1866", type: "hysteria2", server: "179.254.186.152", port: 8443, password: "2c11e026-9a44-47f4-9232-712c7a5288ce", udp: true, sni: "portal-702s5.tokmods.top", obfs: "salamander", obfs-password: "QDubtywIPbBBrO05cbzysuqjcsQf66JE"}
-  - {name: "@SylphNet | 1405-09-19 #36", type: "vless", server: "159.195.207.238", port: 49313, uuid: "855c7aaa-e7d6-463e-971e-d36032744428", udp: true, servername: "159.195.207.238"}
-  - {name: "@SylphNet | 1405-09-19 #82", type: "vless", server: "15.204.97.219", port: 23576, uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5", udp: true, tls: true, servername: "fuck.rkn", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s", short-id: "01"}, network: "raw"}
-  - {name: "@SylphNet | 1405-09-19 #103", type: "vless", server: "15.204.97.216", port: 23576, uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5", udp: true, tls: true, servername: "fuck.rkn", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s", short-id: "01"}, network: "raw"}
-  - {name: "hysteria2-1827145430", server: "62.210.147.2", port: 43115, type: "hysteria2", skip-cert-verify: true, sni: "www.microsoft.com", password: "github.com/Alvin9999-newpac/fanqiang"}
-  - {name: "@SylphNet | 1405-09-19 #26", type: "vmess", server: "188.166.81.135", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, network: "raw", tls: true, servername: "xmfhlpy.com"}
-  - {name: "@SylphNet | 1405-09-19 #9", type: "vmess", server: "209.38.42.238", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, tls: true, servername: "xmfhlpy.com"}
-  - {name: "VLESS-332ms-054", type: "vless", server: "142.111.17.243", port: 443, uuid: "a0cbcae7-53b0-5972-a140-c896694207c2", udp: true, tls: true, servername: "www.microsoft.com", client-fingerprint: "chrome", reality-opts: {public-key: "QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw", short-id: "85338d3f6157600a"}}
-  - {name: "ProxyRift 616", type: "hysteria2", server: "128.254.186.113", port: 13337, password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe", udp: true, sni: "mother-earth.fyi", skip-cert-verify: true}
-  - {name: "ProxyRift 1091", type: "vless", server: "89.106.86.68", port: 443, uuid: "06285b43-b428-4512-9e49-715154406d4a", udp: true, tls: true, servername: "amws.nl.msemse.ru", flow: "xtls-rprx-vision", client-fingerprint: "firefox", reality-opts: {public-key: "5UOYrwJxox0YllW7XaoZf6SCHXrf-FgSHXLlddzX5wY", short-id: "ddd8ad4af8e61f9b"}}
-  - {name: "ProxyRift 562", type: "hysteria2", server: "51.15.16.68", port: 8447, password: "capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB", udp: true, sni: "vpn.local", skip-cert-verify: true, obfs: "salamander", obfs-password: "HVD1C0uyo38mMz8B"}
-  - {name: "hysteria2-1903638912", server: "50.7.38.243", port: 443, type: "hysteria2", skip-cert-verify: false, sni: "promo.betust.net", password: "d4ca9415f0eac7897472e1e5b86d2e96"}
-  - {name: "hysteria2-2049997487", server: "38.76.150.108", port: 36712, type: "hysteria2", skip-cert-verify: true, sni: "38.76.150.108", password: "AIcYjw5Oc9Rrrr9SGDUBbBIC"}
-  - {name: "@SylphNet | 1405-09-19 #19", type: "vless", server: "51.158.206.26", port: 23576, uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5", udp: true, tls: true, servername: "fuck.rkn", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s", short-id: "01"}, network: "raw"}
-  - {name: "ProxyRift 312", type: "hysteria2", server: "45.139.196.53", port: 443, password: "409d337a-0b96-44a4-a034-ff0febbbd2a5", udp: true, sni: "us.oneokser.com"}
-  - {name: "vmess-1958499671", server: "149.7.16.228", port: 1270, type: "vmess", udp: true, tls: true, skip-cert-verify: false, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", network: "tcp"}
-  - {name: "@SylphNet | 1405-09-19 #24", type: "vmess", server: "162.19.82.57", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, tls: true, servername: "xmfhlpy.com"}
-  - {name: "VLESS-394ms-072", type: "vless", server: "9.247.23.209", port: 443, uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f", udp: true, tls: true, servername: "mother-earth.fyi", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"}}
-  - {name: "ProxyRift 556", type: "hysteria2", server: "45.139.196.56", port: 443, password: "409d337a-0b96-44a4-a034-ff0febbbd2a5", udp: true, sni: "edge1.oneokser.com"}
-  - {name: "hysteria2-1854026574", server: "178.17.58.55", port: 443, type: "hysteria2", skip-cert-verify: false, sni: "de-tg.fastlanehosting.ru", password: "M2NbFywBXjS9Ova8SgqRrQkp"}
-  - {name: "hysteria2-2068133692", server: "171.22.183.158", port: 42848, type: "hysteria2", skip-cert-verify: false, sni: "171.22.183.158", password: "04920673-035c-410d-94e4-5b1469d3fb6f"}
-  - {name: "VLESS-386ms-065", type: "vless", server: "104.164.82.74", port: 443, uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f", udp: true, tls: true, servername: "mother-earth.fyi", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"}}
-  - {name: "🇩🇪 113 - DE - VMess/WS - 7777", type: "vmess", server: "62.60.217.179", port: 7777, uuid: "27848739-7e62-4138-9fd3-938a63964b6b", alterId: 0, cipher: "auto", udp: true, network: "ws", ws-opts: {path: "/Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY"}}
-  - {name: "vless-2066778767", server: "51.77.217.70", port: 2053, type: "vless", udp: true, tls: true, servername: "www.cloudflare.com", uuid: "d4ff3428-d624-4ce6-837a-713b14d3841d", network: "tcp", reality-opts: {public-key: "ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA", short-id: "a20cbc598110b179"}, client-fingerprint: "chrome"}
-  - {name: "hysteria2-2071804311", server: "128.254.186.190", port: 13337, type: "hysteria2", skip-cert-verify: false, sni: "mother-earth.fyi", password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"}
-  - {name: "@SylphNet | 1405-09-19 #41", type: "hysteria2", server: "51.15.16.68", port: 8444, password: "capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB", udp: true, sni: "vpn.local", skip-cert-verify: true, obfs: "salamander", obfs-password: "HVD1C0uyo38mMz8B"}
-  - {name: "@SylphNet | 1405-09-19 #10", type: "vmess", server: "46.105.222.155", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, tls: true, servername: "xmfhlpy.com"}
-  - {name: "ProxyRift 1107", type: "hysteria2", server: "151.244.72.56", port: 8444, password: "/ePbb0p3SYbaNNNHIaV+f9jineCeAv0h", udp: true, sni: "n-eu-kdcs.cedarloopsync.com", obfs: "salamander", obfs-password: "sKt8jyHeuoAfPlYZqNqULtZAknPZatHF"}
-  - {name: "@SylphNet | 1405-09-19 #30", type: "hysteria2", server: "62.210.124.146", port: 22000, password: "dongtaiwang.com", udp: true, sni: "www.microsoft.com", skip-cert-verify: true}
-  - {name: "VLESS-391ms-070", type: "vless", server: "185.121.179.122", port: 443, uuid: "63c5f8b3-3d3d-46a9-ae1f-58635cdaf891", udp: true, tls: true, servername: "de.stream-node6.com", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg", short-id: "98753667b2406829"}}
-  - {name: "کانفیگ", type: "vless", server: "zibanabz.jonsonvip.ir", port: 8080, uuid: "0504538a-5bae-48f0-961c-122408c91595", udp: true}
-  - {name: "hysteria2-1827145246", server: "13.36.234.11", port: 443, type: "hysteria2", skip-cert-verify: true, sni: "vpn-fr-001.fastervpn.world", password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"}
-  - {name: "VLESS-405ms-079", type: "vless", server: "193.56.135.132", port: 443, uuid: "f30b0636-e83b-490a-a8cb-00dd40e96395", udp: true, tls: true, servername: "tn.orbivault.ru", flow: "xtls-rprx-vision", client-fingerprint: "firefox", reality-opts: {public-key: "w1mmQKbOEwNNrUA4kNQz3HuHmM_7i_E2viiqPg-Plho", short-id: "19fca52f"}}
-  - {name: "@SylphNet | 1405-09-19 #20", type: "vmess", server: "46.105.222.156", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, tls: true, servername: "xmfhlpy.com"}
-  - {name: "@SylphNet | 1405-09-19 #7", type: "vmess", server: "46.105.222.157", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, tls: true, servername: "xmfhlpy.com"}
-  - {name: "vless-1827150799", server: "free-amsterdam-node-1.cloudwidecdn.com", port: 443, type: "vless", udp: true, tls: true, servername: "www.apple.com", uuid: "44ae52b9-76fc-444d-8e43-186b4384b80a", flow: "xtls-rprx-vision", network: "tcp", reality-opts: {public-key: "PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU", short-id: "1d86d17709852910"}, client-fingerprint: "chrome"}
-  - {name: "VMESS-401ms-076", server: "23.162.152.127", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", network: "tcp"}
-  - {name: "VLESS-425ms-095", type: "vless", server: "185.126.67.23", port: 443, uuid: "06285b43-b428-4512-9e49-715154406d4a", udp: true, tls: true, servername: "de.ultrafastcloud.msemse.ru", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "7OJRfg7ziORdZcaKy-2NwWQ2euoWxi4hFl3buDUW4io", short-id: "4e9596da6fca2aa2"}}
-  - {name: "@SylphNet | 1405-09-19 #29", type: "vless", server: "62.210.91.10", port: 23576, uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5", udp: true, tls: true, servername: "fuck.rkn", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s", short-id: "01"}}
-  - {name: "vless-1827153253", server: "144.31.125.60", port: 443, type: "vless", udp: true, tls: true, servername: "www.intel.com", uuid: "9015f0bc-2053-4ca1-9b9b-a018b97b32d2", flow: "xtls-rprx-vision", network: "tcp", reality-opts: {public-key: "SVgtyuD9khylgHuB0treGekxVSHPOS-wPZTNHUf6zj8", short-id: "85c86a9863"}, client-fingerprint: "chrome"}
-  - {name: "@SylphNet | 1405-09-19 #63", type: "vless", server: "2.31.216.133", port: 8080, uuid: "d10ea503-b527-4b00-8636-bdf5d44845af", udp: true, tls: true, servername: "direct.tkteam-shop.com", flow: "xtls-rprx-vision", client-fingerprint: "chrome"}
-  - {name: "TROJAN-427ms-096", type: "trojan", server: "46.203.233.127", port: 8446, password: "Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF", udp: true, sni: "filesf1c9.static.tv-av.fun"}
-  - {name: "@SylphNet | 1405-09-19 #5", type: "vmess", server: "79.137.99.183", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, tls: true, servername: "xmfhlpy.com"}
-  - {name: "@SylphNet | 1405-09-19 #14", type: "vless", server: "62.210.91.2", port: 23576, uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5", udp: true, tls: true, servername: "fuck.rkn", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s", short-id: "01"}}
-  - {name: "🇨🇦241145 | ⚡️Telegram = t.me/SOSkeyNET", type: "vmess", server: "158.51.123.34", port: 443, uuid: "ee716238-0808-4db5-a6be-145dab475114", alterId: 0, cipher: "auto", udp: true, network: "ws", tls: true, servername: "avgobeat.org", ws-opts: {path: "/linkvws", headers: {Host: "avgobeat.org"}}}
-  - {name: "VLESS-420ms-091", type: "vless", server: "84.75.64.122", port: 443, uuid: "0c68b325-5c39-4b0d-b528-cdab82fc767e", udp: true, tls: true, servername: "875527t.de-p2.hopnode.icu", flow: "xtls-rprx-vision", client-fingerprint: "firefox", reality-opts: {public-key: "NVkfKQribA_P8Q5kWg2-IEf6VP_FpURKxtz_WvSr1X4", short-id: "21bd66a6eed6fbff"}}
-  - {name: "VLESS-392ms-071", type: "vless", server: "89.106.86.69", port: 443, uuid: "06285b43-b428-4512-9e49-715154406d4a", udp: true, tls: true, servername: "amws.nl.msemse.ru", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "5UOYrwJxox0YllW7XaoZf6SCHXrf-FgSHXLlddzX5wY", short-id: "ddd8ad4af8e61f9b"}}
-  - {name: "@SylphNet | 1405-09-19 #21", type: "vmess", server: "91.134.35.72", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, tls: true, servername: "xmfhlpy.com"}
-  - {name: "@SylphNet | 1405-09-19 #50", type: "vless", server: "194.122.84.180", port: 443, uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", udp: true, tls: true, servername: "fr3.starmy.store", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0", short-id: "ee91aef543760cea"}}
-  - {name: "hysteria2-2071819597", server: "vpn-fr-001.fastervpn.world", port: 443, type: "hysteria2", skip-cert-verify: true, sni: "", password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"}
-  - {name: "🏳 XX | 🔴2067ms | ermaozi-212", type: "hysteria2", server: "179.61.138.145", port: 36264, password: "vPNJEy", udp: true, sni: "de2.jey.cc.cd", skip-cert-verify: true, obfs: "salamander", obfs-password: "Telegram@vpnjey"}
-  - {name: "VLESS-432ms-100", type: "vless", server: "186.190.215.12", port: 52014, uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3", udp: true, tls: true, servername: "cloudflare.com", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", short-id: "d4b7e8c1a9f2b3e5"}}
+  - {name: "FREE-US-au-f6fd97", type: "trojan", server: "167.88.61.85", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "resources.browseseniorrolesandenhanceyourcareertoday.com"}
+  - {name: "FREE-US-au-a27e6a", type: "trojan", server: "167.88.61.198", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "cdn.browseseniorrolesandenhanceyourcareertoday.com"}
+  - {name: "FREE-US-au-e73608", type: "trojan", server: "167.88.61.193", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "browseseniorrolesandenhanceyourcareertoday.com"}
+  - {name: "🔑 025 🇺🇸 Bounty VPN | @vless_bounty_bot", type: "hysteria2", server: "47.89.232.46", port: 8443, password: "4afd4e1b1b0edd429b10d800a1cf64a7", udp: true, sni: "47.89.232.46", skip-cert-verify: true}
+  - {name: "FREE-US-au-d82b83", type: "trojan", server: "167.88.61.175", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "blog.browseseniorrolesandenhanceyourcareertoday.com"}
+  - {name: "ProxyRift 1371", server: "18.144.176.31", port: 443, type: "vless", udp: true, tls: true, servername: "www.amd.com", uuid: "8251213a-d8d8-4386-990e-eb278943292d", flow: "xtls-rprx-vision", reality-opts: {public-key: "fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o", short-id: "99d2b87fbd"}, client-fingerprint: "chrome"}
+  - {name: "ProxyRift 398", server: "169.197.142.68", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 1234", server: "192.255.149.219", port: 443, type: "vless", udp: true, tls: true, servername: "www.cloudflare.com", uuid: "9346a2f7-193d-4a9f-a64a-2386f530068e", flow: "xtls-rprx-vision", reality-opts: {public-key: "18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk", short-id: "96c3071ad2ae0e73"}, client-fingerprint: "chrome"}
+  - {name: "By EbraSha 🧿", type: "vmess", server: "84.17.41.2", port: 18000, uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe", alterId: 0, cipher: "auto", udp: true}
+  - {name: "ProxyRift 1250", server: "185.18.250.2", port: 443, type: "vless", udp: true, tls: true, servername: "worker3.nojisoj4574.workers.dev", uuid: "1058c340-5e14-45ff-bd10-ebd64a225be2", network: "ws", ws-opts: {path: "/", headers: {Host: "worker3.nojisoj4574.workers.dev"}}, client-fingerprint: "firefox"}
+  - {name: "ProxyRift 1467", server: "xinxuanx.duckdns.org", port: 58, type: "vless", udp: true, servername: "xinxuanx.duckdns.org", uuid: "9045d71f-4157-4cbd-a129-f7992926f4b6"}
+  - {name: "🇺🇸182644", type: "vless", server: "15.204.97.216", port: 23576, uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5", udp: true, tls: true, servername: "fuck.rkn", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s", short-id: "01"}}
+  - {name: "🆔ar14n24b 🔒 VL-TCP- ❔ XX 47ms", type: "vless", server: "15.204.97.219", port: 23576, uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5", udp: true, tls: true, servername: "fuck.rkn", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s", short-id: "01"}}
+  - {name: "US 🇺🇸 | @Raydikalx | DDAF10", type: "vmess", server: "172.66.0.1", port: 443, uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a", alterId: 0, cipher: "auto", udp: true, network: "ws", tls: true, servername: "guanwang.awsno.com", ws-opts: {path: "/hls/cctv5phd.m3u8", headers: {Host: "guanwang.awsno.com"}}}
+  - {name: "vmess-2081189482", server: "38.143.66.142", port: 1270, type: "vmess", udp: true, tls: true, skip-cert-verify: false, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", network: "tcp"}
+  - {name: "ProxyRift 1217", server: "38.107.236.166", port: 8443, type: "vless", udp: true, tls: true, skip-cert-verify: true, servername: "3h-unitedstates3.09vpn.com", uuid: "48572af1-d091-457b-a86e-4a457e99927f", network: "ws", ws-opts: {path: "/vless/", headers: {Host: "3h-unitedstates3.09vpn.com"}}, client-fingerprint: "chrome"}
+  - {name: "🔑 070 🇺🇸 Bounty VPN | @vless_bounty_bot", type: "hysteria2", server: "172.87.24.53", port: 8443, password: "fce629d692a7b1ad71a17dae29d8b3c6", udp: true, skip-cert-verify: true}
+  - {name: "ProxyRift 163", server: "38.76.150.25", port: 443, type: "vless", udp: true, tls: true, servername: "gateway.icloud.com", uuid: "8d87ed9f-5bca-4414-ad98-34ed9ffc7c21", flow: "xtls-rprx-vision", reality-opts: {public-key: "R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA", short-id: "b55cf7eaff554a3d"}, client-fingerprint: "chrome"}
+  - {name: "ProxyRift 414", server: "38.76.150.108", port: 36712, type: "hysteria2", udp: true, tls: true, skip-cert-verify: true, servername: "38.76.150.108", password: "AIcYjw5Oc9Rrrr9SGDUBbBIC"}
+  - {name: "By EbraSha 🪐", type: "vmess", server: "23.162.200.198", port: 18000, uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe", alterId: 0, cipher: "auto", udp: true}
+  - {name: "ProxyRift 077", server: "167.88.63.99", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "FREE-US-au-0a1d69", type: "trojan", server: "216.152.156.49", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "cdn.healthcarejobshubenhancemedicalprofessionalskillstoday.com"}
+  - {name: "ProxyRift 004", server: "167.88.63.37", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 1149", server: "169.197.143.223", port: 443, type: "vmess", udp: true, tls: true, servername: "avgobeat.org", uuid: "ee716238-0808-4db5-a6be-145dab475114", alterId: 0, cipher: "auto", network: "ws", ws-opts: {path: "/linkvws"}}
+  - {name: "ProxyRift 192", server: "167.88.63.39", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 389", server: "172.111.36.137", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 032", server: "172.111.36.147", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 1314", server: "172.111.36.123", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "vmess-1961344249", server: "38.22.17.64", port: 1270, type: "vmess", udp: true, tls: true, skip-cert-verify: false, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", network: "tcp"}
+  - {name: "ProxyRift 010", server: "172.111.36.244", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 104", server: "167.88.63.47", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "vmess-1975435113", server: "38.64.138.135", port: 1270, type: "vmess", udp: true, tls: true, skip-cert-verify: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", network: "tcp"}
+  - {name: "vmess-1975435120", server: "38.128.66.241", port: 1270, type: "vmess", udp: true, tls: true, skip-cert-verify: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", network: "tcp"}
+  - {name: "ProxyRift 378", server: "38.22.17.251", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "FREE-US-au-c3f311", type: "trojan", server: "216.152.155.59", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "api.nextjobopportunityandclaimyouridealrole.com"}
+  - {name: "ProxyRift 447", server: "23.106.155.178", port: 802, type: "vless", udp: true, tls: true, servername: "mymi.zhmajcl.dpdns.org", uuid: "59ded0dc-106a-4c00-aef8-1d7a6ffb931c", network: "ws", ws-opts: {headers: {Host: "mymi.zhmajcl.dpdns.org"}}, client-fingerprint: "random"}
+  - {name: "ProxyRift 1701", server: "38.128.66.32", port: 52014, type: "vless", udp: true, tls: true, servername: "cloudflare.com", uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3", flow: "xtls-rprx-vision", reality-opts: {public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", short-id: "d4b7e8c1a9f2b3e5"}, client-fingerprint: "random"}
+  - {name: "ProxyRift 029", server: "38.22.17.197", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "vless-1854004025", server: "67.220.73.204", port: 18662, type: "vless", udp: true, tls: true, servername: "www.apple.com", uuid: "814bd064-544d-4255-a070-5705c03f6da9", flow: "xtls-rprx-vision", network: "tcp", reality-opts: {public-key: "k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0", short-id: "48050fab"}, client-fingerprint: "random"}
+  - {name: "ProxyRift 365", server: "38.128.66.212", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 141", server: "38.64.138.187", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 209", server: "38.128.66.249", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 383", server: "38.22.17.89", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 155", server: "162.251.61.46", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 366", server: "162.251.60.97", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 394", server: "172.111.36.126", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 033", server: "67.220.74.250", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 409", server: "66.163.125.51", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 1254", server: "172.111.38.246", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 174", server: "67.220.95.49", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 105", server: "38.107.226.5", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 031", server: "38.91.107.57", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 385", server: "162.251.62.42", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 395", server: "172.111.36.253", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 205", server: "38.91.106.159", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 382", server: "67.220.74.188", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 1298", server: "us02.dedione.mirrorspeed.com", port: 443, type: "vless", udp: true, tls: true, servername: "www.microsoft.com", uuid: "a0cbcae7-53b0-5972-a140-c896694207c2", reality-opts: {public-key: "QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw", short-id: "85338d3f6157600a"}, client-fingerprint: "chrome"}
+  - {name: "ProxyRift 078", server: "162.251.62.35", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 560", server: "66.94.121.46", port: 443, type: "hysteria2", udp: true, tls: true, skip-cert-verify: true, servername: "vk.com", password: "gf1:gfhysteria2024"}
+  - {name: "ProxyRift 1327", server: "176.122.158.11", port: 2087, type: "vless", udp: true, tls: true, servername: "www.cloudflare.com", uuid: "154c54e0-028d-4c8a-9512-7ad1588cce2a", flow: "xtls-rprx-vision", reality-opts: {public-key: "dV6-Xn1FCpiYvbJ1o79HjMr0IJg29xacSQcaD4jeKAM", short-id: "f8d85e1a92219c3c"}, client-fingerprint: "edge"}
+  - {name: "ProxyRift 030", server: "216.106.182.225", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 093", server: "66.163.125.149", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 1133", server: "159.89.87.21", port: 28190, type: "vless", udp: true, tls: true, servername: "aws.amazon.com", alpn: ["networld_vpn-channel"], uuid: "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e", flow: "xtls-rprx-vision", reality-opts: {public-key: "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno"}, client-fingerprint: "chrome"}
+  - {name: "ProxyRift 028", server: "162.251.62.31", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "FREE-US-au-652b48", type: "trojan", server: "170.101.101.19", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "learn.explorecreativejobsandenhanceyourcareerportfolio.com"}
+  - {name: "FREE-US-au-d30e2e", type: "trojan", server: "170.101.101.67", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "courses.explorecreativejobsandenhanceyourcareerportfolio.com"}
+  - {name: "ProxyRift 081", server: "38.91.100.69", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 377", server: "66.154.102.29", port: 8444, type: "hysteria2", udp: true, tls: true, skip-cert-verify: true, servername: "66.154.102.29", password: "Hy2@66.154.102.29#Secure"}
+  - {name: "ProxyRift 388", server: "38.91.100.16", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "FREE-CA-au-db073b", type: "trojan", server: "216.152.147.93", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "connectingpeoplewithgreatjobs.com"}
+  - {name: "ProxyRift 1177", server: "185.95.231.156", port: 443, type: "vless", udp: true, tls: true, servername: "www.apple.com", uuid: "1f8cf47a-b66a-4916-979f-26edfcf44eea", flow: "xtls-rprx-vision", reality-opts: {public-key: "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To", short-id: "a3a578ab"}, client-fingerprint: "chrome"}
+  - {name: "FREE-CA-au-baa780", type: "trojan", server: "216.152.147.48", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "courses.connectingpeoplewithgreatjobs.com"}
+  - {name: "ProxyRift 1129", server: "142.202.48.87", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 1229", server: "38.121.43.108", port: 52014, type: "vless", udp: true, tls: true, servername: "cloudflare.com", uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3", flow: "xtls-rprx-vision", reality-opts: {public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", short-id: "d4b7e8c1a9f2b3e5"}, client-fingerprint: "chrome"}
+  - {name: "ProxyRift 1681", server: "199.195.254.136", port: 27393, type: "vless", udp: true, tls: true, servername: "www.apple.com", uuid: "a3d18bab-1760-4002-8d81-41cb3b9fa77a", reality-opts: {public-key: "QNCSQOamj8nmYHLUNfsQ9ZhwexU5eGUW3TiNGzCxl3w", short-id: "a827c5c49e9bcf48"}, client-fingerprint: "chrome"}
+  - {name: "ProxyRift 142", server: "38.121.43.102", port: 52014, type: "vless", udp: true, tls: true, servername: "cloudflare.com", uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3", flow: "xtls-rprx-vision", reality-opts: {public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", short-id: "d4b7e8c1a9f2b3e5"}, client-fingerprint: "random"}
+  - {name: "ProxyRift 006", server: "38.83.114.83", port: 52014, type: "vless", udp: true, tls: true, servername: "cloudflare.com", uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3", flow: "xtls-rprx-vision", reality-opts: {public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", short-id: "d4b7e8c1a9f2b3e5"}, client-fingerprint: "chrome"}
+  - {name: "🏁RELAY-188.114.99.137-0411", type: "vmess", server: "188.114.99.137", port: 443, uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a", alterId: 0, cipher: "auto", udp: true, network: "ws", tls: true, servername: "guanwang.awsno.com", ws-opts: {path: "/hls/cctv5phd.m3u8", headers: {Host: "guanwang.awsno.com"}}}
+  - {name: "vless-2127756569", server: "82.148.230.250", port: 443, type: "vless", udp: true, tls: true, servername: "www.apple.com", uuid: "bc912911-ebd1-4df7-85aa-8173ff03637c", flow: "xtls-rprx-vision", network: "tcp", reality-opts: {public-key: "sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg", short-id: "34d522eb873ccc55"}, client-fingerprint: "chrome"}
+  - {name: "⚡08", type: "vless", server: "142.111.17.243", port: 443, uuid: "a0cbcae7-53b0-5972-a140-c896694207c2", udp: true, tls: true, servername: "www.microsoft.com", client-fingerprint: "chrome", reality-opts: {public-key: "QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw", short-id: "85338d3f6157600a"}}
+  - {name: "FREE-US-au-745f50", type: "trojan", server: "216.152.155.23", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "courses.nextjobopportunityandclaimyouridealrole.com"}
+  - {name: "ProxyRift 016", server: "38.125.120.177", port: 443, type: "vless", udp: true, tls: true, servername: "www.apple.com", uuid: "58c71bfc-ec29-4b4a-b255-b32d9bc4b125", flow: "xtls-rprx-vision", reality-opts: {public-key: "LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8", short-id: "472c65f5eb2cec18"}, client-fingerprint: "chrome"}
+  - {name: "ProxyRift 140", server: "198.247.127.131", port: 443, type: "vless", udp: true, tls: true, servername: "addons.mozilla.org", uuid: "59548d2d-5d7c-4328-aa81-0d5614da0c1b", flow: "xtls-rprx-vision", reality-opts: {public-key: "vmHHRwA9ER6c8dfgtL-gh2HBMCvjySy1xLimqYpLiCI"}, client-fingerprint: "firefox"}
+  - {name: "ProxyRift 399", server: "3.16.50.88", port: 443, type: "hysteria2", udp: true, tls: true, skip-cert-verify: true, servername: "3.16.50.88", password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"}
+  - {name: "ProxyRift 561", server: "154.23.160.126", port: 8444, type: "trojan", udp: true, tls: true, skip-cert-verify: true, servername: "154.23.160.126", password: "7791bb300c8e7840b29e95b062148425"}
+  - {name: "ProxyRift 023", server: "66.70.179.198", port: 2053, type: "vless", udp: true, tls: true, servername: "www.google.com", uuid: "54e63e71-e69e-4955-ad51-20b8dcb23587", reality-opts: {public-key: "M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU", short-id: "d9706edfd06bbdd1"}, client-fingerprint: "chrome"}
+  - {name: "Channel id: @ConfigV2RayNG 🇺🇸", type: "vmess", server: "172.64.145.93", port: 443, uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a", alterId: 0, cipher: "auto", udp: true, network: "ws", tls: true, servername: "guanwang.awsno.com", ws-opts: {path: "/hls/cctv5phd.m3u8", headers: {Host: "guanwang.awsno.com"}}}
+  - {name: "ProxyRift 1309", server: "149.40.57.135", port: 52014, type: "vless", udp: true, tls: true, servername: "cloudflare.com", uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3", flow: "xtls-rprx-vision", reality-opts: {public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", short-id: "d4b7e8c1a9f2b3e5"}, client-fingerprint: "chrome"}
+  - {name: "ProxyRift 1610", server: "169.197.141.159", port: 443, type: "vmess", udp: true, tls: true, servername: "avgobeat.org", uuid: "ee716238-0808-4db5-a6be-145dab475114", alterId: 0, cipher: "auto", network: "ws", ws-opts: {path: "/linkvws", headers: {Host: "avgobeat.org"}}}
+  - {name: "ProxyRift 459", server: "104.194.145.26", port: 35546, type: "vless", udp: true, servername: "104.194.145.26", uuid: "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"}
+  - {name: "ProxyRift 413", server: "107.172.3.234", port: 8443, type: "vmess", udp: true, uuid: "f05aa8f7-2dea-41d8-abbe-425de0eca7dd", alterId: 0, cipher: "auto", network: "ws", ws-opts: {path: "/609f98eb5e487534"}}
+  - {name: "ProxyRift 094", server: "67.220.74.197", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "vless-1853340594", server: "47.251.108.158", port: 443, type: "vless", udp: true, tls: true, servername: "www.cloudflare.com", uuid: "975fc322-6e38-434b-a53c-d39fed49b9a9", flow: "xtls-rprx-vision", network: "tcp", reality-opts: {public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs", short-id: "896f52ba2cfca903"}, client-fingerprint: "chrome"}
+  - {name: "ProxyRift 1158", server: "57.129.131.200", port: 4443, type: "vless", udp: true, servername: "57.129.131.200", uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"}
+  - {name: "ProxyRift 452", server: "104.194.145.26", port: 52856, type: "vless", udp: true, servername: "104.194.145.26", uuid: "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"}
+  - {name: "ProxyRift 1616", server: "38.91.101.135", port: 52014, type: "vless", udp: true, tls: true, servername: "cloudflare.com", uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3", flow: "xtls-rprx-vision", reality-opts: {public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", short-id: "d4b7e8c1a9f2b3e5"}, client-fingerprint: "ios"}
+  - {name: "ProxyRift 1566", server: "159.195.207.238", port: 49313, type: "vless", udp: true, servername: "159.195.207.238", uuid: "855c7aaa-e7d6-463e-971e-d36032744428"}
+  - {name: "ProxyRift 533", server: "quick2.634570.xyz", port: 33556, type: "tuic", udp: true, tls: true, sni: "quick2.634570.xyz", alpn: ["h3"], uuid: "4aa8b639-21ab-45df-acf3-1b9f9a605e35", password: "alvin9999.com", congestion-controller: "bbr", udp-relay-mode: "native"}
+  - {name: "ProxyRift 1624", server: "65.109.182.74", port: 8585, type: "vless", udp: true, servername: "65.109.182.74", uuid: "c57dfe75-f85d-45db-a59a-56ec1563ea84"}
+  - {name: "By EbraSha 🥷", type: "vmess", server: "172.111.146.64", port: 80, uuid: "05b8c783-7f59-47f9-9923-06a465679f6a", alterId: 0, cipher: "auto", udp: true, network: "ws", ws-opts: {path: "/vmess/"}}
+  - {name: "🏁RELAY-172.67.190.164-0414", type: "vmess", server: "172.67.190.164", port: 443, uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a", alterId: 0, cipher: "auto", udp: true, network: "ws", tls: true, servername: "guanwang.awsno.com", ws-opts: {path: "/hls/cctv5phd.m3u8", headers: {Host: "guanwang.awsno.com"}}}
+  - {name: "ProxyRift 1209", server: "23.175.24.62", port: 443, type: "vless", udp: true, tls: true, servername: "www.apple.com", uuid: "f0c9d84f-f740-4652-9ebb-d9dcca00c69f", flow: "xtls-rprx-vision", reality-opts: {public-key: "c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU", short-id: "a63367d06006b716"}, client-fingerprint: "safari"}
+  - {name: "trojan-2074052222", server: "193.123.160.109", port: 8443, type: "trojan", udp: true, skip-cert-verify: true, sni: "193.123.160.109", password: "F3NzMNuYnG7akU2mSlBY"}
+  - {name: "ProxyRift 1473", server: "158.101.151.157", port: 443, type: "vless", udp: true, tls: true, servername: "www.microsoft.com", uuid: "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a", flow: "xtls-rprx-vision", reality-opts: {public-key: "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8", short-id: "684c7531e599dec0"}, client-fingerprint: "chrome"}
+  - {name: "ProxyRift 1644", server: "103.137.215.121", port: 443, type: "vless", udp: true, tls: true, servername: "www.apple.com", uuid: "7d68db13-75fc-4b2f-a2c6-e4923dc3d308", flow: "xtls-rprx-vision", reality-opts: {public-key: "Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA", short-id: "9de0781494911ff3"}, client-fingerprint: "chrome"}
+  - {name: "🇰🇷 27 - KR - VMess - 800", type: "vmess", server: "129.154.61.196", port: 800, uuid: "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0", alterId: 0, cipher: "auto", udp: true}
+  - {name: "ProxyRift 1462", server: "154.9.247.40", port: 443, type: "vless", udp: true, tls: true, servername: "www.cloudflare.com", uuid: "3963f2bd-4aea-4461-b8e5-d485c76de9ce", flow: "xtls-rprx-vision", reality-opts: {public-key: "5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I", short-id: "67e88077ab331caa"}, client-fingerprint: "chrome"}
+  - {name: "ProxyRift 1779", server: "168.138.43.75", port: 80, type: "vmess", udp: true, servername: "168.138.43.75", uuid: "11c3627f-31e8-4695-dfbd-34076e2f1f5d", alterId: 0, cipher: "auto", network: "ws", ws-opts: {path: "/cctv13.m3u8"}}
+  - {name: "ProxyRift 1495", server: "jp-03.xinghang.org", port: 443, type: "vless", udp: true, tls: true, servername: "jp-03.xinghang.org", uuid: "9954bea0-c285-466a-a202-56be02073c0a", flow: "xtls-rprx-vision", reality-opts: {public-key: "Oq_lAVgXJInOOyrmsG92EIGX3kCLJN8YWWyeTz5RLTo", short-id: "4fef1ceba530f593"}, client-fingerprint: "chrome"}
+  - {name: "ProxyRift 1573", server: "161.33.20.255", port: 8880, type: "vmess", udp: true, uuid: "e0856508-d693-450a-a099-455091dc4f25", alterId: 0, cipher: "auto", network: "ws", ws-opts: {path: "e0856508-d693-450a-a099-455091dc4f25-vm"}}
+  - {name: "vless-2134265202", server: "64.110.117.244", port: 443, type: "vless", udp: true, tls: true, skip-cert-verify: true, servername: "oracle.hdgame.top", uuid: "6cc5cdb7-92b1-45cf-9004-a5969f9c3e9d", flow: "xtls-rprx-vision", network: "tcp"}
+  - {name: "ProxyRift 1207", server: "116.206.93.33", port: 443, type: "vless", udp: true, tls: true, servername: "www.apple.com", uuid: "6860a77e-bade-46f9-a014-07a9d5403e1f", flow: "xtls-rprx-vision", reality-opts: {public-key: "QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI", short-id: "9b395e284c122848"}, client-fingerprint: "chrome"}
+  - {name: "ProxyRift 631", server: "129.225.181.46", port: 8443, type: "hysteria2", udp: true, tls: true, skip-cert-verify: true, servername: "129.225.181.46", password: "oracle_hy2_pass_2026"}
+  - {name: "ProxyRift 1494", server: "jp-04.xinghang.org", port: 443, type: "vless", udp: true, tls: true, servername: "jp-04.xinghang.org", uuid: "9954bea0-c285-466a-a202-56be02073c0a", flow: "xtls-rprx-vision", reality-opts: {public-key: "nEM6WTxBnW4ZABbfcJ_qOjz4gMyygybhR-RuUB6nbQo", short-id: "030f3e53ac56f327"}, client-fingerprint: "chrome"}
+  - {name: "ProxyRift 605", server: "198.247.124.187", port: 23456, type: "hysteria2", udp: true, tls: true, skip-cert-verify: true, servername: "www.bing.com", password: "dongtaiwang.com"}
+  - {name: "🇺🇸US-🚀@VPNine1", type: "vless", server: "162.35.101.177", port: 443, uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839", udp: true, tls: true, servername: "0592efg.us8.h1clayd.click", client-fingerprint: "chrome", reality-opts: {public-key: "cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk", short-id: "bd8f712209a9c283"}, network: "grpc", grpc-opts: {grpc-service-name: "99f2107b03f8"}}
+  - {name: "By EbraSha 🩸", type: "vmess", server: "47.250.135.244", port: 10000, uuid: "aedc66b8-99d7-4a21-8310-61870e7f870d", alterId: 0, cipher: "auto", udp: true}
+  - {name: "By EbraSha 🛸", type: "vmess", server: "149.88.23.207", port: 18000, uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe", alterId: 0, cipher: "auto", udp: true}
+  - {name: "ProxyRift 1428", server: "jp-02.xinghang.org", port: 443, type: "vless", udp: true, tls: true, servername: "jp-02.xinghang.org", uuid: "9954bea0-c285-466a-a202-56be02073c0a", flow: "xtls-rprx-vision", reality-opts: {public-key: "bYtPxB7hQsJykRufqUd0_HqLLgeK8TUDzCuvIBeobRU", short-id: "723ce9c1c9600b9c"}, client-fingerprint: "chrome"}
+  - {name: "ProxyRift 757", server: "172.64.155.209", port: 8080, type: "vless", udp: true, servername: "172.64.155.209", uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5", network: "ws", ws-opts: {path: "/", headers: {Host: "free.nadun.store"}}}
+  - {name: "By EbraSha 📱", type: "vmess", server: "149.88.23.202", port: 18000, uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe", alterId: 0, cipher: "auto", udp: true, network: "raw"}
+  - {name: "ProxyRift 665", server: "185.184.223.135", port: 443, type: "hysteria2", udp: true, tls: true, skip-cert-verify: true, servername: "bing.com", password: "9df5fd4683520f3ca1b87bf140efd3e3"}
+  - {name: "ProxyRift 1489", server: "45.142.120.9", port: 443, type: "vless", udp: true, tls: true, servername: "exzomne9uess.ssegfsgvfetgsvbherbsderhsbehwh.workers.dev", uuid: "50414e45-4c5f-5a45-5553-3a16f3365f2c", network: "ws", ws-opts: {path: "/stream/PANEL_ZEUS/3a16f3365f2c", headers: {Host: "exzomne9uess.ssegfsgvfetgsvbherbsderhsbehwh.workers.dev"}}}
+  - {name: "By EbraSha 📱-2", type: "vmess", server: "guanwang.awsno.com", port: 443, uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a", alterId: 0, cipher: "auto", udp: true, network: "ws", tls: true, ws-opts: {path: "/hls/cctv5phd.m3u8"}}
+  - {name: "ProxyRift 217", server: "45.145.40.35", port: 443, type: "vless", udp: true, tls: true, servername: "deepl.com", uuid: "b8eeb3e8-0049-5247-e2d1-cc1f3bb81928", reality-opts: {public-key: "7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU", short-id: "0b13a6123f41"}, client-fingerprint: "firefox"}
+  - {name: "ProxyRift 952", server: "179.254.94.184", port: 8443, type: "hysteria2", udp: true, tls: true, skip-cert-verify: true, servername: "179.254.94.184", password: "0b396097d052915ef304b40d2bda6a2d"}
+  - {name: "ProxyRift 1653", server: "136.176.68.34", port: 443, type: "vless", udp: true, tls: true, servername: "www.apple.com", uuid: "dbf3f074-3b18-43f3-b82a-debd8c879c69", flow: "xtls-rprx-vision", reality-opts: {public-key: "Jcm0TjP_kw-KmJoiG5EGyY5sQ9RGeqlX9Ajd3ZCnSAo", short-id: "a6040129ad7f4b74"}, client-fingerprint: "random"}
+  - {name: "ProxyRift 1128", server: "142.202.51.42", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 116", server: "171.22.183.158", port: 42848, type: "hysteria2", udp: true, tls: true, servername: "171.22.183.158", password: "04920673-035c-410d-94e4-5b1469d3fb6f"}
+  - {name: "ProxyRift 567", server: "13.36.234.11", port: 443, type: "hysteria2", udp: true, tls: true, skip-cert-verify: true, servername: "vpn-fr-001.fastervpn.world", password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"}
+  - {name: "vmess-1961366598", server: "209.38.42.238", port: 1270, type: "vmess", udp: true, tls: true, skip-cert-verify: false, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", network: "tcp"}
+  - {name: "ProxyRift 360", server: "187.55.160.3", port: 443, type: "vless", udp: true, tls: true, servername: "heron-glade.cdn.cachefleet.com", uuid: "beba0174-8eaa-4061-b1db-ef1481a9b296", network: "grpc", grpc-opts: {grpc-service-name: "lqf494l6wg00q71y"}, client-fingerprint: "qq"}
+  - {name: "ProxyRift 730", server: "62.210.7.139", port: 60111, type: "hysteria2", udp: true, tls: true, skip-cert-verify: true, servername: "css.rbxcdn.com", password: "github.com/Alvin9999-newpac/fanqiang"}
+  - {name: "ProxyRift 137", server: "51.89.194.151", port: 2053, type: "vless", udp: true, tls: true, servername: "www.apple.com", uuid: "7a321450-69a3-4fe5-b347-ad2169e5d284", reality-opts: {public-key: "OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA", short-id: "c36042c276917a43"}, client-fingerprint: "chrome"}
+  - {name: "ProxyRift 172", server: "187.55.160.251", port: 443, type: "vless", udp: true, tls: true, servername: "quartz-nook.cdn.cachefleet.com", uuid: "69177c5d-f933-483e-adae-9f5b42af7e99", network: "grpc", grpc-opts: {grpc-service-name: "c8x3crmft37rre36"}, client-fingerprint: "qq"}
+  - {name: "ProxyRift 1435", server: "82.41.50.104", port: 20057, type: "vless", udp: true, tls: true, servername: "aws.amazon.com", uuid: "c597ad5d-e376-4681-9d5e-8210cdd0f59e", reality-opts: {public-key: "iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4", short-id: "46e3b75cd192562a"}, client-fingerprint: "firefox"}
+  - {name: "ProxyRift 129", server: "193.108.117.61", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 453", server: "188.166.81.135", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "ProxyRift 1147", server: "201.4.100.9", port: 443, type: "vless", udp: true, tls: true, servername: "betmenvpn.store", uuid: "cc84e386-b814-4cc8-bef1-a0732da9a6b3", flow: "xtls-rprx-vision", reality-opts: {public-key: "D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA", short-id: "29ec2393169cc890"}, client-fingerprint: "firefox"}
+  - {name: "ProxyRift 035", server: "185.177.229.95", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "vless-2144906989", server: "165.231.104.218", port: 8443, type: "vless", udp: true, tls: true, skip-cert-verify: false, servername: "api.adhara.gripe", uuid: "4a677799-92e2-41bf-88be-b84edfe2820a", flow: "xtls-rprx-vision", network: "tcp"}
+  - {name: "vmess-1960827265", server: "149.7.16.228", port: 1270, type: "vmess", udp: true, tls: true, skip-cert-verify: false, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", network: "tcp"}
+  - {name: "vless-2136763175", server: "116.202.183.81", port: 443, type: "vless", udp: true, tls: true, skip-cert-verify: false, servername: "24c-48cf-8-de-d.vitaminp.ir", uuid: "109fe686-024c-48cf-8f74-6a8e938a0464", flow: "xtls-rprx-vision", network: "tcp"}
+  - {name: "🇦🇪AE-🚀@VPNine1", type: "vless", server: "31.59.169.173", port: 443, uuid: "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81", udp: true, tls: true, servername: "31-59-169-173.sslip.io", client-fingerprint: "chrome", reality-opts: {public-key: "QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8", short-id: "f3893dce87b95694"}, network: "grpc", grpc-opts: {grpc-service-name: "grpc"}}
+  - {name: "ProxyRift 120", server: "91.107.253.127", port: 443, type: "vless", udp: true, servername: "91.107.253.127", uuid: "05c1e0ae-20b2-497e-b3fb-4ec61d80c005", network: "ws"}
+  - {name: "vmess-2144723644", server: "leviko-nl1811.shopingggg.ir", port: 1270, type: "vmess", udp: true, tls: true, skip-cert-verify: false, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", network: "tcp"}
+  - {name: "ProxyRift 660", server: "170.114.45.6", port: 8080, type: "vless", udp: true, servername: "170.114.45.6", uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5", network: "ws", ws-opts: {path: "/", headers: {Host: "free.nadun.store"}}}
+  - {name: "vmess-1971566610", server: "193.108.119.87", port: 1270, type: "vmess", udp: true, tls: true, skip-cert-verify: false, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", network: "tcp"}
+  - {name: "ProxyRift 1283", server: "84.75.64.117", port: 25360, type: "vless", udp: true, tls: true, servername: "bd09cbr.nl10.hopnode.icu", uuid: "53a44f0c-a480-4042-802c-92e796ed77c9", flow: "xtls-rprx-vision", reality-opts: {public-key: "pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k", short-id: "4a32765e4de4cfc9"}, client-fingerprint: "firefox"}
+  - {name: "vless-2125092898", server: "50.7.120.205", port: 443, type: "vless", udp: true, tls: true, skip-cert-verify: true, servername: "uqhpqlij.failspace.top", uuid: "e70665b6-6fcd-4e8d-b9cf-cc39bd2ee5bc", flow: "xtls-rprx-vision", network: "tcp"}
+  - {name: "ProxyRift 466", server: "9.247.54.38", port: 2223, type: "vless", udp: true, tls: true, servername: "oxaeprivett.ru", uuid: "a6730fb5-a88f-4e9d-992d-e11d19c370d9", network: "grpc", grpc-opts: {grpc-service-name: "grpc-telemetry"}, reality-opts: {public-key: "a2TOFpteTaek1Dmp8YobdJa9bvQa0hABN7uOSwejnSU", short-id: "61cd5e57d0089e02"}, client-fingerprint: "chrome"}
+  - {name: "ProxyRift 1416", server: "84.75.64.217", port: 443, type: "vless", udp: true, tls: true, servername: "875527t.de-p2.hopnode.icu", uuid: "0c68b325-5c39-4b0d-b528-cdab82fc767e", flow: "xtls-rprx-vision", reality-opts: {public-key: "NVkfKQribA_P8Q5kWg2-IEf6VP_FpURKxtz_WvSr1X4", short-id: "21bd66a6eed6fbff"}, client-fingerprint: "firefox"}
+  - {name: "ProxyRift 170", server: "23.162.152.127", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "🇫🇷 27 - FR - VMess/TLS - 1270", type: "vmess", server: "46.105.222.157", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, tls: true, servername: "xmfhlpy.com"}
+  - {name: "vless-2121641934", server: "91.107.251.238", port: 443, type: "vless", udp: true, tls: true, skip-cert-verify: false, servername: "24c-48cf-8-de-d.vitaminp.ir", uuid: "109fe686-024c-48cf-8f74-6a8e938a0464", flow: "xtls-rprx-vision", network: "tcp"}
+  - {name: "YFZ", type: "vless", server: "163.245.42.56", port: 443, uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f", udp: true, tls: true, servername: "mother-earth.fyi", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"}}
+  - {name: "ProxyRift 034", server: "172.99.189.239", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto"}
+  - {name: "تو", type: "vless", server: "sc-thenetherlands2.09vpn.com", port: 80, uuid: "e73df646-1f62-41bf-8c50-653497d603d0", udp: true, network: "ws", ws-opts: {path: "/vless/", headers: {Host: "SC-TheNetherlands2.09vpn.com"}}}
+  - {name: "@V2ray_Alpha🦣", type: "vless", server: "9.247.23.209", port: 443, uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f", udp: true, tls: true, servername: "mother-earth.fyi", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"}}
+  - {name: "ProxyRift 679", server: "160.187.100.109", port: 443, type: "hysteria2", udp: true, tls: true, skip-cert-verify: true, servername: "160.187.100.109", password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"}
+  - {name: "ProxyRift 675", server: "103.115.109.49", port: 443, type: "hysteria2", udp: true, tls: true, skip-cert-verify: true, servername: "t.me", password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"}
+  - {name: "ProxyRift 1222", server: "31.76.39.74", port: 443, type: "vless", udp: true, tls: true, servername: "dol.roytg.com", uuid: "e91a08fa-f796-45e9-a55d-a9c814ccb556", flow: "xtls-rprx-vision", reality-opts: {public-key: "2kMtZ2qV1FEFz32rxNy36YhgkogRnwtufucgy0drrSw", short-id: "fc5009f0c25385e5"}, client-fingerprint: "randomized"}
+  - {name: "ProxyRift 1281", server: "167.17.64.176", port: 52014, type: "vless", udp: true, tls: true, servername: "cloudflare.com", uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3", flow: "xtls-rprx-vision", reality-opts: {public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", short-id: "d4b7e8c1a9f2b3e5"}, client-fingerprint: "random"}
+  - {name: "🇻🇳[www.v2nodes.com] vless-VN-1... #1", type: "vless", server: "150.95.109.109", port: 2086, uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b", udp: true}
+  - {name: "🇫🇷 58 - FR - VMess/TLS - 1270", type: "vmess", server: "46.105.222.155", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, tls: true, servername: "xmfhlpy.com"}
   - {name: "FREE-CH-au-9fab88", type: "trojan", server: "208.69.78.19", port: 443, password: "0ab6c98dae3b48e8b9c4a776b6c9c19a", udp: true, sni: "www.yourultimateprofessionalcareerhub.com"}
-  - {name: "VLESS-421ms-092", type: "vless", server: "86.54.28.75", port: 443, uuid: "44ae52b9-76fc-444d-8e43-186b4384b80a", udp: true, tls: true, servername: "www.apple.com", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU", short-id: "1d86d17709852910"}}
-  - {name: "VLESS-424ms-094", type: "vless", server: "172.99.189.133", port: 52014, uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3", udp: true, tls: true, servername: "cloudflare.com", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", short-id: "d4b7e8c1a9f2b3e5"}}
-  - {name: "vless-1827154832", server: "edge.bookmai.com", port: 443, type: "vless", udp: true, tls: true, servername: "mother-earth.fyi", uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f", flow: "xtls-rprx-vision", network: "tcp", reality-opts: {public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc", short-id: ""}, client-fingerprint: "chrome"}
-  - {name: "VLESS-444ms-109", type: "vless", server: "57.131.38.163", port: 2053, uuid: "06184d34-c8c0-403b-9df7-f5cbd865650f", udp: true, tls: true, servername: "www.cloudflare.com", client-fingerprint: "chrome", reality-opts: {public-key: "r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI", short-id: "26add55edd7d1e11"}}
-  - {name: "VLESS-490ms-127", type: "vless", server: "31.59.169.173", port: 443, uuid: "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81", udp: true, tls: true, servername: "31-59-169-173.sslip.io", client-fingerprint: "chrome", reality-opts: {public-key: "QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8", short-id: "f3893dce87b95694"}, network: "grpc", grpc-opts: {grpc-service-name: "grpc"}}
-  - {name: "@SylphNet | 1405-09-19 #201", type: "vless", server: "ov-france1.09vpn.com", port: 80, uuid: "25f86cb1-2140-4085-abcb-c3a0ea7a4be0", udp: true, servername: "ov-france1.09vpn.com", network: "ws", ws-opts: {path: "/vless/", headers: {Host: "ov-france1.09vpn.com"}}}
-  - {name: "@SylphNet | 1405-09-19 #18", type: "vmess", server: "46.105.222.153", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, tls: true, servername: "xmfhlpy.com"}
-  - {name: "VLESS-449ms-112", type: "vless", server: "208.69.78.217", port: 2053, uuid: "d29d7c7e-3dc0-4f21-9861-501ffbf936ae", udp: true, tls: true, servername: "www.apple.com", client-fingerprint: "chrome", reality-opts: {public-key: "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU", short-id: "e5bf7369f94cab43"}}
-  - {name: "ProxyRift 1550", type: "vless", server: "177.202.71.170", port: 443, uuid: "06285b43-b428-4512-9e49-715154406d4a", udp: true, tls: true, servername: "plcdn-a1.msemse.ru", flow: "xtls-rprx-vision", client-fingerprint: "firefox", reality-opts: {public-key: "0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA", short-id: "58b281371fb21d07"}}
-  - {name: "ProxyRift 1176", type: "vless", server: "193.148.253.75", port: 443, uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839", udp: true, tls: true, servername: "f0d7aft.nl13.h1clayd.click", client-fingerprint: "firefox", reality-opts: {public-key: "kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI", short-id: "8956c57cb4c4f8d2"}}
-  - {name: "🇸🇪 瑞典_01 - v2raydog.com", type: "vless", server: "136.148.219.215", port: 443, uuid: "d15522ca-4673-47a8-8b05-fdbb00cc2ab1", udp: true, tls: true, servername: "samtalsrum.mooo.com", flow: "xtls-rprx-vision", client-fingerprint: "firefox", reality-opts: {public-key: "W_Gh2SipeptUT6nDrxghHTWJRx4Je0A0VWEa3GZZmDc"}}
-  - {name: "VLESS-457ms-115", type: "vless", server: "152.53.182.222", port: 8443, uuid: "9e42c913-9d18-46ba-8017-93bcd6fce6c2", udp: true, tls: true, servername: "www.github.com", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU", short-id: "10e6b484e4ec"}}
-  - {name: "Channel : @Daily_Configs", type: "vmess", server: "154.47.19.225", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, tls: true, servername: "xmfhlpy.com"}
-  - {name: "@SylphNet | 1405-09-19 #61", type: "vless", server: "london1.herfeishoo20.com", port: 443, uuid: "05c1e0ae-20b2-497e-b3fb-4ec61d80c005", udp: true, network: "ws", ws-opts: {path: "/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM", headers: {Host: "varzesh3.com"}}}
-  - {name: "VLESS-485ms-124", type: "vless", server: "84.75.64.244", port: 443, uuid: "ae727302-8491-4887-b1c5-559cf7e348bf", udp: true, tls: true, servername: "619d4dt.pl12.safetunn.shop", client-fingerprint: "firefox", reality-opts: {public-key: "CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8", short-id: "3931b14844ada3ca"}}
-  - {name: "ProxyRift 1303", type: "hysteria2", server: "177.3.252.70", port: 443, password: "0456b119-77f5-4262-9220-a4ce928de66a", udp: true, sni: "pl3.nihaoschool.space"}
-  - {name: "🇺🇸", type: "vless", server: "api.ferrin.uk", port: 443, uuid: "96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50", udp: true, tls: true, servername: "96c7d0b7.ferrin.uk", client-fingerprint: "firefox", network: "xhttp"}
-  - {name: "ProxyRift 1143", type: "vless", server: "54.37.136.194", port: 2053, uuid: "9958519e-fd0b-4e73-8169-68d807f35c69", udp: true, tls: true, servername: "www.apple.com", client-fingerprint: "chrome", reality-opts: {public-key: "pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8", short-id: "c11f8da39d01266b"}}
-  - {name: "vless-2040427848", server: "45.194.66.177", port: 443, type: "vless", udp: true, tls: true, skip-cert-verify: false, servername: "31tawwo0.virtual-network.lol", uuid: "352a250d-080b-47b5-b7db-f9f8fa31c551", flow: "xtls-rprx-vision", network: "tcp"}
-  - {name: "@SylphNet | 1405-09-19 #16", type: "vless", server: "fr3.starmy.store", port: 443, uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", udp: true, tls: true, servername: "fr3.starmy.store", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0", short-id: "ee91aef543760cea"}}
-  - {name: "ProxyRift 1776", type: "vless", server: "168.110.21.56", port: 18461, uuid: "0314428a-6fe4-4f90-ab0e-559ac1f8a190", udp: true}
-  - {name: "VLESS-515ms-143", type: "vless", server: "45.137.201.170", port: 443, uuid: "06285b43-b428-4512-9e49-715154406d4a", udp: true, tls: true, servername: "bl2-mwscloud.msemse.ru", flow: "xtls-rprx-vision", client-fingerprint: "firefox", reality-opts: {public-key: "0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4", short-id: "165392389d994467"}}
-  - {name: "VLESS-596ms-176", type: "vless", server: "88.216.130.52", port: 443, uuid: "6bdb99f8-ff57-48de-bc83-f81339e95337", udp: true, tls: true, servername: "cloud.on3ok.com", client-fingerprint: "firefox", reality-opts: {public-key: "shReJB9qcFJwR2jR0CElV3nrLVsxbi6DCQhA2nBLN3Q", short-id: "d1a124bd123d6fd6"}, network: "grpc", grpc-opts: {grpc-service-name: "api.v1.StreamService"}}
-  - {name: "VLESS-477ms-120", type: "vless", server: "201.58.190.223", port: 443, uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d", udp: true, tls: true, servername: "lesson7.schoolpizorbz.xyz", flow: "xtls-rprx-vision", client-fingerprint: "ios", reality-opts: {public-key: "GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE", short-id: "2e3656d5425ca623"}}
-  - {name: "VLESS-837ms-225", type: "vless", server: "196.240.6.120", port: 443, uuid: "96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50", udp: true, tls: true, servername: "96c7d0b7.ferrin.uk", client-fingerprint: "firefox", network: "xhttp"}
-  - {name: "VLESS-7098ms-343", type: "vless", server: "5.8.93.203", port: 443, uuid: "4ffa1335-44ab-41d1-91b9-a4ddbba7c078", udp: true, tls: true, servername: "gofuture.games", client-fingerprint: "chrome", reality-opts: {public-key: "iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM"}, network: "xhttp"}
-  - {name: "@SylphNet | 1405-09-19 #107", type: "vless", server: "172.233.21.78", port: 65008, uuid: "bb7021de-934a-4d67-a339-9ca00c4ff2f3", udp: true, tls: true, servername: "www.cloudflare.com", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU", short-id: "1f2519bb96e5589c"}}
-  - {name: "VLESS-603ms-178", type: "vless", server: "217.144.186.218", port: 2053, uuid: "98bf7a11-dc28-45d8-a10e-5182314adbe5", udp: true, tls: true, servername: "cover.pulsedvpn.ru", client-fingerprint: "firefox", reality-opts: {public-key: "vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0", short-id: "2d68a3ea032368b8"}, network: "grpc", grpc-opts: {grpc-service-name: "grpc"}}
-  - {name: "@SylphNet | 1405-09-19 #11", type: "vless", server: "185.181.61.35", port: 8443, uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", udp: true, tls: true, servername: "no1.nfnpx.online", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ", short-id: "80658c8c412c90a1"}}
-  - {name: "VLESS-586ms-173", type: "vless", server: "196.240.5.28", port: 443, uuid: "e9756df6-c789-416d-b264-6d94035b9e17", udp: true, tls: true, servername: "e9756df6.ferrin.uk", client-fingerprint: "firefox", network: "xhttp"}
-  - {name: "vless-1827151292", server: "2.59.183.167", port: 443, type: "vless", udp: true, tls: true, servername: "www.samsung.com", uuid: "301d514e-4aa0-47b0-ba44-a0cb891cd52f", network: "tcp", reality-opts: {public-key: "OZVjfQBboTDTBw0baMFqzVPsVUI4FNQmspTEb0b0zW4", short-id: "a1b2c3d4"}, client-fingerprint: "chrome"}
-  - {name: "TROJAN-624ms-183", type: "trojan", server: "31.77.138.59", port: 443, password: "wmE07TDrSE4z1-c6weJurQP827HLp6wQ", udp: true, sni: "fl.global-cdn.org", network: "grpc", grpc-opts: {grpc-service-name: "ajv"}}
-  - {name: "ProxyRift 1270", type: "vless", server: "87.76.164.6", port: 443, uuid: "06285b43-b428-4512-9e49-715154406d4a", udp: true, tls: true, servername: "lv-outgress.cdn.msemse.ru", flow: "xtls-rprx-vision", client-fingerprint: "firefox", reality-opts: {public-key: "tkvZv6vOQHNQIhbPTf-RakrxeCoM0ZMFbje6aGbVohE", short-id: "f88163fb9c4da491"}}
-  - {name: "VMESS-566ms-166", server: "103.88.232.55", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", network: "tcp"}
-  - {name: "@SylphNet | 1405-09-19 #25", type: "vless", server: "nl2.nfnpx.online", port: 443, uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", udp: true, tls: true, servername: "nl2.nfnpx.online", flow: "xtls-rprx-vision", client-fingerprint: "firefox", reality-opts: {public-key: "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I", short-id: "76fcb5564b425e62"}, network: "raw"}
-  - {name: "VLESS-690ms-204", type: "vless", server: "91.108.189.10", port: 443, uuid: "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81", udp: true, tls: true, servername: "91-108-189-10.sslip.io", client-fingerprint: "chrome", reality-opts: {public-key: "Der0ecA0XVxBF6ZDWRaH2piMh2cuCsDN1zqzr5HDB1M", short-id: "cf24c8ef2fb0a005"}, network: "grpc", grpc-opts: {grpc-service-name: "grpc"}}
-  - {name: "🇺🇸 美国 | USA 3", server: "starlink-fus6.6send.com", port: 443, type: "hysteria2", skip-cert-verify: true, sni: "www.cloudflare.com", password: "d91XKJU2awhSJj-b67lPDD5I"}
-  - {name: "🇧🇾 BY_15", type: "vless", server: "by1.nfnpx.online", port: 443, uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", udp: true, tls: true, servername: "by1.nfnpx.online", flow: "xtls-rprx-vision", client-fingerprint: "firefox", reality-opts: {public-key: "jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8", short-id: "9169314a19131b2f"}}
-  - {name: "ProxyRift 1451", type: "vless", server: "132.243.242.246", port: 9543, uuid: "3d8554fe-5048-49cb-851c-b5f7074dd83b", udp: true, tls: true, servername: "storage.yandexcloud.net", flow: "xtls-rprx-vision", client-fingerprint: "firefox", reality-opts: {public-key: "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc", short-id: "123abcdf"}}
-  - {name: "ProxyRift 1398", type: "vless", server: "samtalsrum.mooo.com", port: 443, uuid: "d15522ca-4673-47a8-8b05-fdbb00cc2ab1", udp: true, tls: true, servername: "samtalsrum.mooo.com", flow: "xtls-rprx-vision", client-fingerprint: "firefox", reality-opts: {public-key: "W_Gh2SipeptUT6nDrxghHTWJRx4Je0A0VWEa3GZZmDc"}, network: "raw"}
-  - {name: "ProxyRift 1121", type: "vless", server: "144.31.131.15", port: 443, uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", udp: true, tls: true, servername: "by1.nfnpx.online", flow: "xtls-rprx-vision", client-fingerprint: "firefox", reality-opts: {public-key: "jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8", short-id: "9169314a19131b2f"}}
-  - {name: "@SylphNet | 1405-09-19 #117", type: "vless", server: "150.40.126.36", port: 443, uuid: "6bdb99f8-ff57-48de-bc83-f81339e95337", udp: true, tls: true, servername: "static-7wpa.sagereef.org", client-fingerprint: "firefox", network: "grpc", grpc-opts: {grpc-service-name: "mobile.api.Event"}}
-  - {name: "ProxyRift 1851", type: "hysteria2", server: "150.230.229.100", port: 20000, password: "CyG0RFxMjzs41uQD4OLuHQ==", udp: true, sni: "hy2-br2.whuiy.xyz", obfs: "salamander", obfs-password: "CyG0RFxMjzs41uQD4OLuHQ=="}
-  - {name: "VLESS-502ms-138", type: "vless", server: "62.93.166.168", port: 52014, uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3", udp: true, tls: true, servername: "cloudflare.com", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", short-id: "d4b7e8c1a9f2b3e5"}}
-  - {name: "TROJAN-800ms-219", type: "trojan", server: "151.115.101.137", port: 443, password: "2wVh7zEyoTHQ6VXyzWq_2spKGsGaXhKh", udp: true, sni: "static.24ip.me"}
-  - {name: "TROJAN-629ms-186", type: "trojan", server: "132.243.223.7", port: 443, password: "RYu8qCUwDP80Ts6d36977u6o0ea1qb0U", udp: true, sni: "fl.global-cdn.org", network: "grpc", grpc-opts: {grpc-service-name: "ajv"}}
-  - {name: "vmess-1958678634", server: "138.199.55.230", port: 1270, type: "vmess", udp: true, tls: true, skip-cert-verify: false, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", network: "tcp"}
-  - {name: "VLESS-518ms-145", type: "vless", server: "82.118.16.187", port: 443, uuid: "dc2259c4-388e-4285-ba18-df619b6672b6", udp: true, tls: true, servername: "www.cloudflare.com", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU", short-id: "cd6065902eea7a02"}}
-  - {name: "@SylphNet | 1405-09-19 #118", type: "vless", server: "45.95.169.31", port: 443, uuid: "6bdb99f8-ff57-48de-bc83-f81339e95337", udp: true, tls: true, servername: "cloud-3ijg.sagereef.org", client-fingerprint: "firefox", network: "grpc", grpc-opts: {grpc-service-name: "mobile.api.Event"}}
-  - {name: "VLESS-469ms-117", type: "vless", server: "196.240.4.23", port: 443, uuid: "0a6d793d-c0a7-4085-ab1e-7a8273c6516e", udp: true, tls: true, servername: "0a6d793d.ferrin.uk", client-fingerprint: "chrome", network: "xhttp"}
-  - {name: "ProxyRift 1228", type: "vless", server: "130.12.47.179", port: 2053, uuid: "bf14dc50-e9f2-49fd-8642-620446edeafb", udp: true, tls: true, servername: "v1-24z.pages.dev", network: "ws", ws-opts: {path: "/fp=chromefp=chrome", headers: {Host: "v1-24z.pages.dev"}}}
-  - {name: "ProxyRift 1434", type: "vless", server: "104.18.0.1", port: 2052, uuid: "5744e593-1cc8-48fa-b8ca-57cd494fe35b", udp: true, servername: "eu02.123450908.xyz", client-fingerprint: "chrome", network: "ws", ws-opts: {path: "/rain1226", headers: {Host: "eu02.123450908.xyz"}}}
-  - {name: "ProxyRift 598", type: "hysteria2", server: "95.216.27.15", port: 8444, password: "capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO", udp: true, sni: "vpn.local", skip-cert-verify: true, obfs: "salamander", obfs-password: "RdUhzis2KPCYxV3y"}
-  - {name: "VLESS-512ms-142", type: "vless", server: "82.118.16.189", port: 443, uuid: "29f178f7-f96f-46ba-8fc0-bbcd690ba788", udp: true, tls: true, servername: "www.cloudflare.com", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4", short-id: "1e9a49dd374c1191"}}
-  - {name: "ProxyRift 1297", type: "vless", server: "132.243.242.40", port: 9543, uuid: "54b7761a-113d-4f4c-8552-95cf3e314f15", udp: true, tls: true, servername: "storage.yandexcloud.net", flow: "xtls-rprx-vision", client-fingerprint: "firefox", reality-opts: {public-key: "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc", short-id: "123abcdf"}}
-  - {name: "ProxyRift 1300", type: "vmess", server: "uk01a.anyco.vip", port: 443, uuid: "9242ddb3-4b5c-451e-890a-7d7294a28f8f", alterId: 0, cipher: "auto", udp: true, network: "ws", tls: true, servername: "uk01a.anyco.vip", ws-opts: {path: "/ccLS/fsldse_192.m3u8", headers: {Host: "www.bing.com"}}}
-  - {name: "VLESS-1254ms-264", type: "vless", server: "132.243.242.115", port: 9543, uuid: "54b7761a-113d-4f4c-8552-95cf3e314f15", udp: true, tls: true, servername: "storage.yandexcloud.net", flow: "xtls-rprx-vision", client-fingerprint: "firefox", reality-opts: {public-key: "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc", short-id: "123abcdf"}}
-  - {name: "@SylphNet | 1405-09-19 #120", type: "vless", server: "45.95.169.35", port: 443, uuid: "6bdb99f8-ff57-48de-bc83-f81339e95337", udp: true, tls: true, servername: "pages-q2dd.sagereef.org", client-fingerprint: "firefox", network: "grpc", grpc-opts: {grpc-service-name: "mobile.api.Event"}}
-  - {name: "ProxyRift 1153", type: "vless", server: "amws.nl.msemse.ru", port: 443, uuid: "06285b43-b428-4512-9e49-715154406d4a", udp: true, tls: true, servername: "amws.nl.msemse.ru", flow: "xtls-rprx-vision", client-fingerprint: "firefox", reality-opts: {public-key: "5UOYrwJxox0YllW7XaoZf6SCHXrf-FgSHXLlddzX5wY", short-id: "ddd8ad4af8e61f9b"}}
-  - {name: "ProxyRift 1586", type: "vless", server: "153.56.229.81", port: 443, uuid: "63752397-93b6-4508-960e-d02af372e220", udp: true, tls: true, servername: "4d4f0et.ee5.safetunn.shop", client-fingerprint: "firefox", reality-opts: {public-key: "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI", short-id: "e8295d03424ff37a"}}
-  - {name: "VLESS-737ms-212", type: "vless", server: "45.95.169.44", port: 443, uuid: "6bdb99f8-ff57-48de-bc83-f81339e95337", udp: true, tls: true, servername: "shop-2pbd.sagereef.org", client-fingerprint: "firefox", network: "grpc", grpc-opts: {grpc-service-name: "mobile.api.Event"}}
-  - {name: "VLESS-523ms-148", type: "vless", server: "84.75.64.57", port: 443, uuid: "bb64b41e-e4f8-4ebd-a83d-310fb5543068", udp: true, tls: true, servername: "6ae0866f.fi23.hopnode.icu", client-fingerprint: "firefox", reality-opts: {public-key: "DdqsZ4b8RxJZDLRrHM6tk5uWTGgUzJ7FvutGA-aUFgc", short-id: "235fd2228a7b1a19"}}
-  - {name: "@SylphNet | 1405-09-19 #127", type: "vless", server: "179.254.166.8", port: 443, uuid: "ae63fc82-33cf-4e57-abf1-431067ee54ff", udp: true, tls: true, servername: "rankbackoff.cleanfoodshop.org", client-fingerprint: "firefox", network: "grpc", grpc-opts: {grpc-service-name: "/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"}}
-  - {name: "🇺🇸 美国 | USA 5", server: "starlink-fus3.6send.com", port: 443, type: "hysteria2", skip-cert-verify: true, sni: "www.cloudflare.com", password: "MxVP5vREzh_ugO-cdR8F7udW"}
-  - {name: "BIN ✓ verified 10.12 11:12 UTC · VLESS 5", type: "vless", server: "178.214.125.5", port: 443, uuid: "b97f0812-31dd-4855-9e6d-c27d235e7637", udp: true, tls: true, servername: "7k2mx9qvwp.mail.ru", flow: "xtls-rprx-vision", client-fingerprint: "firefox", reality-opts: {public-key: "ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY", short-id: "6172ba9cffe9c22f"}}
-  - {name: "VLESS-532ms-149", type: "vless", server: "179.253.81.232", port: 443, uuid: "b992a31d-b5ed-4df9-ba75-628ee095fa37", udp: true, tls: true, servername: "tgemergency.avecenturio.com", flow: "xtls-rprx-vision", client-fingerprint: "firefox"}
-  - {name: "@SylphNet | 1405-09-19 #64", type: "vless", server: "dr.lezzatflow.ir", port: 8080, uuid: "d10ea503-b527-4b00-8636-bdf5d44845af", udp: true, tls: true, servername: "direct.tkteam-shop.com", flow: "xtls-rprx-vision", client-fingerprint: "chrome"}
-  - {name: "VLESS-1485ms-272", type: "vless", server: "196.240.6.121", port: 443, uuid: "20be5387-ac14-45ea-a9d5-9ceb89eb64da", udp: true, tls: true, servername: "20be5387.ferrin.uk", client-fingerprint: "firefox", network: "xhttp"}
-  - {name: "VLESS-582ms-171", type: "vless", server: "45.8.93.75", port: 443, uuid: "06285b43-b428-4512-9e49-715154406d4a", udp: true, tls: true, servername: "st2-sitestorage.msemse.ru", flow: "xtls-rprx-vision", client-fingerprint: "firefox", reality-opts: {public-key: "IRp5J4564KstKDoI5KET9R_W9FZmobaW2wn4koEgJW4", short-id: "6f436f54dd74608f"}}
-  - {name: "ProxyRift 1726", type: "hysteria2", server: "193.25.216.138", port: 443, password: "9ee33b58-056f-403a-bca7-4949d8fd0e36", udp: true, sni: "buketmoi.online"}
-  - {name: "VLESS-550ms-161", type: "vless", server: "84.75.64.201", port: 443, uuid: "0c68b325-5c39-4b0d-b528-cdab82fc767e", udp: true, tls: true, servername: "6afe6ft.ee1.hopnode.icu", flow: "xtls-rprx-vision", client-fingerprint: "firefox", reality-opts: {public-key: "8qiB_dtt6ydzp1NL6gz5lv5fhqD3ETXara54NDCUsTU", short-id: "83ccdf1a74af46f1"}}
-  - {name: "@SylphNet | 1405-09-19 #167", type: "vless", server: "138.124.86.230", port: 48115, uuid: "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b", udp: true, tls: true, servername: "138-124-86-230.sslip.io", client-fingerprint: "firefox", network: "grpc", grpc-opts: {grpc-service-name: "138-124-86-230-sslip-io"}}
-  - {name: "VLESS-1585ms-277", type: "vless", server: "195.123.226.21", port: 443, uuid: "6589c320-db68-43cd-a273-b46299bab355", udp: true, tls: true, servername: "gateway.icloud.com", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo", short-id: "77bb0d07bddbc832"}}
-  - {name: "ProxyRift 1528", type: "vless", server: "de.ultrafastcloud.msemse.ru", port: 443, uuid: "06285b43-b428-4512-9e49-715154406d4a", udp: true, tls: true, servername: "de.ultrafastcloud.msemse.ru", flow: "xtls-rprx-vision", client-fingerprint: "firefox", reality-opts: {public-key: "7OJRfg7ziORdZcaKy-2NwWQ2euoWxi4hFl3buDUW4io", short-id: "4e9596da6fca2aa2"}, network: "raw"}
-  - {name: "YFZ", type: "vless", server: "upload.plumstatic.com", port: 443, uuid: "397ed0a1-5afd-472b-b3d8-3112146bceef", udp: true, tls: true, servername: "upload.plumstatic.com", network: "ws", ws-opts: {path: "/ws"}}
-  - {name: "@SylphNet | 1405-09-19 #123", type: "trojan", server: "sclass-c2.catcat321.com", port: 20003, password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246", udp: true, sni: "hk.catxstar.com"}
-  - {name: "VLESS-670ms-199", type: "vless", server: "150.40.126.39", port: 443, uuid: "6bdb99f8-ff57-48de-bc83-f81339e95337", udp: true, tls: true, servername: "store-s73x.sagereef.org", client-fingerprint: "firefox", network: "grpc", grpc-opts: {grpc-service-name: "mobile.api.Event"}}
-  - {name: "hysteria2-1901880718", server: "promo.betust.net", port: 443, type: "hysteria2", skip-cert-verify: false, sni: "promo.betust.net", password: "d4ca9415f0eac7897472e1e5b86d2e96"}
-  - {name: "hysteria2-2068862816", server: "91.211.27.231", port: 42848, type: "hysteria2", skip-cert-verify: false, sni: "171.22.183.158", password: "04920673-035c-410d-94e4-5b1469d3fb6f"}
-  - {name: "vless-1950427481", server: "45.86.61.133", port: 443, type: "vless", udp: true, tls: true, servername: "deepl.com", uuid: "e2f3ddd0-10f1-421f-b684-4c943986da65", flow: "xtls-rprx-vision", network: "tcp", reality-opts: {public-key: "GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs", short-id: "15affa0af66dfc79"}, client-fingerprint: "qq"}
-  - {name: "VMESS-550ms-160", server: "103.14.27.207", port: 1270, type: "vmess", udp: true, tls: true, servername: "xmfhlpy.com", uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", network: "tcp"}
-  - {name: "ProxyRift 1314", type: "vless", server: "lond-1.turbo-tunnel.com", port: 443, uuid: "afaa13a7-f578-4d29-9396-caf1cc7fe49b", udp: true, tls: true, servername: "lond-1.turbo-tunnel.com", client-fingerprint: "chrome", network: "grpc", grpc-opts: {grpc-service-name: "assets0949de8b9829"}}
-  - {name: "ProxyRift 1864", type: "vless", server: "72.56.41.134", port: 443, uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", udp: true, tls: true, servername: "usa3.nfnpx.online", flow: "xtls-rprx-vision", client-fingerprint: "firefox", reality-opts: {public-key: "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4", short-id: "c47eebaddf019503"}}
-  - {name: "ProxyRift 1348", type: "hysteria2", server: "nl.masikvpn.lol", port: 443, password: "9ee33b58-056f-403a-bca7-4949d8fd0e36", udp: true, sni: "buketmoi.online"}
-  - {name: "VMESS-698ms-207", server: "149.88.23.207", port: 18000, type: "vmess", udp: true, tls: false, uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe", alterId: 0, cipher: "auto", network: "tcp"}
-  - {name: "@SylphNet | 1405-09-19 #3", type: "vless", server: "ch4.timingsupport.ir", port: 29004, uuid: "9eb74f46-a4d2-4776-8298-35b6dbb218e4", udp: true, tls: true, servername: "chtls.timingsupport.ir", client-fingerprint: "chrome", network: "xhttp"}
-  - {name: "ProxyRift 1487", type: "vless", server: "usa3.nfnpx.online", port: 443, uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", udp: true, tls: true, servername: "usa3.nfnpx.online", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4", short-id: "c47eebaddf019503"}}
-  - {name: "TROJAN-589ms-174", type: "trojan", server: "78.17.171.140", port: 2053, password: "t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX", udp: true, sni: "ra-p1.victorycloud.ru", network: "ws", ws-opts: {path: "/2fc2ec03a65d451dffa4592d68c43a29?", headers: {Host: "ra-p1.victorycloud.ru"}}}
-  - {name: "VLESS-666ms-197", type: "vless", server: "23.175.24.62", port: 443, uuid: "f0c9d84f-f740-4652-9ebb-d9dcca00c69f", udp: true, tls: true, servername: "www.apple.com", flow: "xtls-rprx-vision", client-fingerprint: "safari", reality-opts: {public-key: "c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU", short-id: "a63367d06006b716"}}
-  - {name: "VLESS-734ms-210", type: "vless", server: "196.198.111.244", port: 8443, uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25", udp: true, tls: true, servername: "6b128932-v4.cervantes.org.uk", flow: "xtls-rprx-vision", client-fingerprint: "chrome"}
-  - {name: "ProxyRift 1368", type: "vless", server: "lv-outgress.cdn.msemse.ru", port: 443, uuid: "06285b43-b428-4512-9e49-715154406d4a", udp: true, tls: true, servername: "lv-outgress.cdn.msemse.ru", flow: "xtls-rprx-vision", client-fingerprint: "firefox", reality-opts: {public-key: "tkvZv6vOQHNQIhbPTf-RakrxeCoM0ZMFbje6aGbVohE", short-id: "f88163fb9c4da491"}}
-  - {name: "VLESS-1445ms-269", type: "vless", server: "179.254.94.184", port: 443, uuid: "2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60", udp: true, tls: true, servername: "www.bing.com", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc", short-id: "e6052385636f0700"}}
-  - {name: "ProxyRift 1498", type: "vless", server: "196.198.111.251", port: 8443, uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25", udp: true, tls: true, servername: "6b128932-v4.cervantes.org.uk", flow: "xtls-rprx-vision", client-fingerprint: "edge"}
-  - {name: "hysteria2-1827145136", server: "8.211.175.236", port: 8443, type: "hysteria2", skip-cert-verify: true, sni: "", password: "u63SxILNwtrQZ7Y1ZrFaZfsA"}
-  - {name: "🇫🇷 法国 | FRA 2", server: "starlink-ffr1.251313.xyz", port: 443, type: "hysteria2", skip-cert-verify: true, sni: "www.cloudflare.com", password: "d91XKJU2awhSJj-b67lPDD5I"}
-  - {name: "vmess-1827158786", server: "47.250.135.244", port: 10000, type: "vmess", udp: true, uuid: "aedc66b8-99d7-4a21-8310-61870e7f870d", alterId: 0, cipher: "auto", network: "tcp"}
+  - {name: "ProxyRift 1500", server: "172.99.189.133", port: 52014, type: "vless", udp: true, tls: true, servername: "cloudflare.com", uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3", flow: "xtls-rprx-vision", reality-opts: {public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", short-id: "d4b7e8c1a9f2b3e5"}, client-fingerprint: "random"}
+  - {name: "🇫🇷 24 - FR - VMess/TLS - 1270", type: "vmess", server: "79.137.99.183", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, tls: true, servername: "xmfhlpy.com"}
+  - {name: "ProxyRift 1361", server: "51.77.217.70", port: 2053, type: "vless", udp: true, tls: true, servername: "www.cloudflare.com", uuid: "d4ff3428-d624-4ce6-837a-713b14d3841d", reality-opts: {public-key: "ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA", short-id: "a20cbc598110b179"}, client-fingerprint: "firefox"}
+  - {name: "🇫🇷 49 - FR - VMess/TLS - 1270", type: "vmess", server: "46.105.222.156", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, tls: true, servername: "xmfhlpy.com"}
+  - {name: "🇫🇷 36 - FR - VMess/TLS - 1270", type: "vmess", server: "162.19.82.57", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, tls: true, servername: "xmfhlpy.com"}
+  - {name: "ProxyRift 1181", server: "51.255.37.164", port: 443, type: "vless", udp: true, tls: true, servername: "mother-earth.fyi", uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f", flow: "xtls-rprx-vision", reality-opts: {public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"}, client-fingerprint: "chrome"}
+  - {name: "Tel-@ProxyMtAlpha🥚", type: "vless", server: "104.164.82.74", port: 443, uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f", udp: true, tls: true, servername: "mother-earth.fyi", flow: "xtls-rprx-vision", client-fingerprint: "chrome", reality-opts: {public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"}}
+  - {name: "ProxyRift 1146", server: "208.69.78.217", port: 2053, type: "vless", udp: true, tls: true, servername: "www.apple.com", uuid: "d29d7c7e-3dc0-4f21-9861-501ffbf936ae", reality-opts: {public-key: "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU", short-id: "e5bf7369f94cab43"}, client-fingerprint: "chrome"}
+  - {name: "🇳🇱", type: "vless", server: "165.231.104.218", port: 8443, uuid: "5524a128-0265-49bb-9e9f-98d2b226b7bb", udp: true, tls: true, servername: "api-v2.adhara.gripe", flow: "xtls-rprx-vision", client-fingerprint: "firefox"}
+  - {name: "vless-1853341188", server: "51.38.71.147", port: 8443, type: "vless", udp: true, tls: true, skip-cert-verify: true, servername: "node-uk.connectsuite.org", uuid: "c08f0056-7a6d-4931-813b-aaa3cdd00aed", network: "tcp"}
+  - {name: "ProxyRift 680", server: "vpn-tw-002.fastervpn.world", port: 443, type: "hysteria2", udp: true, tls: true, skip-cert-verify: true, servername: "127.0.0.1", password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"}
+  - {name: "EPODONIOS", type: "vless", server: "sc-thenetherlands1.09vpn.com", port: 80, uuid: "40cc9b52-25b8-4cd5-8b45-715ae26e6baf", udp: true, network: "ws", ws-opts: {path: "/vless/", headers: {Host: "SC-TheNetherlands1.09vpn.com"}}}
+  - {name: "ProxyRift 1253", server: "167.17.64.42", port: 52014, type: "vless", udp: true, tls: true, servername: "cloudflare.com", uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3", flow: "xtls-rprx-vision", reality-opts: {public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", short-id: "d4b7e8c1a9f2b3e5"}, client-fingerprint: "edge"}
+  - {name: "ProxyRift 1464", server: "64.188.67.160", port: 8443, type: "vless", udp: true, tls: true, servername: "tradingview.com", uuid: "1d1eda2e-0bd7-4478-877b-1c5425c6c4dd", flow: "xtls-rprx-vision", reality-opts: {public-key: "yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38", short-id: "8f3c6e2a1b5d4f09"}, client-fingerprint: "firefox"}
+  - {name: "ProxyRift 1279", server: "212.227.235.66", port: 2053, type: "vless", udp: true, tls: true, servername: "www.apple.com", uuid: "06b21aa9-65fe-4896-b0b6-a72182e1ed8a", reality-opts: {public-key: "vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU", short-id: "385366c80310403d"}, client-fingerprint: "safari"}
+  - {name: "ProxyRift 1588", server: "nl2.nfnpx.online", port: 443, type: "vless", udp: true, tls: true, servername: "nl2.nfnpx.online", uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", flow: "xtls-rprx-vision", reality-opts: {public-key: "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I", short-id: "76fcb5564b425e62"}, client-fingerprint: "firefox"}
+  - {name: "ProxyRift 154", server: "222.167.237.236", port: 443, type: "vless", udp: true, tls: true, servername: "tansy-crest.cdn.cachefleet.com", uuid: "6a5c4777-1341-47ac-acc2-edd4473df18d", network: "grpc", grpc-opts: {grpc-service-name: "3fa1cdac1830d911"}, client-fingerprint: "firefox"}
+  - {name: "ProxyRift 1003", server: "128.254.186.146", port: 13337, type: "hysteria2", udp: true, tls: true, skip-cert-verify: true, servername: "off", password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"}
+  - {name: "ProxyRift 1156", server: "83.168.111.1", port: 443, type: "vless", udp: true, tls: true, servername: "fishstore.northern-harbor.org", uuid: "3fd9709c-5266-4a87-83b2-786f7b0f9664", flow: "xtls-rprx-vision", client-fingerprint: "firefox"}
+  - {name: "vless-2115525283", server: "191.217.215.186", port: 2053, type: "vless", udp: true, tls: true, skip-cert-verify: true, servername: "191.217.215.186", uuid: "fbe22815-0718-4eae-816f-e91c67d15b54", flow: "xtls-rprx-vision", network: "tcp"}
+  - {name: "ProxyRift 182", server: "194.122.84.180", port: 443, type: "vless", udp: true, tls: true, servername: "fr3.starmy.store", uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", flow: "xtls-rprx-vision", reality-opts: {public-key: "7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0", short-id: "ee91aef543760cea"}, client-fingerprint: "chrome"}
+  - {name: "ProxyRift 358", server: "222.167.237.177", port: 443, type: "vless", udp: true, tls: true, servername: "myrtle-sound.cdn.cachefleet.com", uuid: "f4a16e97-d212-4693-aca6-156e7ae21d28", network: "grpc", grpc-opts: {grpc-service-name: "86851c9f1da3ba07"}, client-fingerprint: "chrome"}
+  - {name: "vless-2109237940", server: "191.217.215.228", port: 2053, type: "vless", udp: true, tls: true, skip-cert-verify: true, servername: "191.217.215.228", uuid: "fbe22815-0718-4eae-816f-e91c67d15b54", flow: "xtls-rprx-vision", network: "tcp"}
+  - {name: "ProxyRift 1414", server: "144.124.236.237", port: 443, type: "vless", udp: true, tls: true, servername: "nl1.nfnpx.online", uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", flow: "xtls-rprx-vision", reality-opts: {public-key: "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I", short-id: "76fcb5564b425e62"}, client-fingerprint: "firefox"}
+  - {name: "🇫🇷 71 - FR - VMess/TLS - 1270", type: "vmess", server: "91.134.35.72", port: 1270, uuid: "5c040f1d-45db-43bd-8d46-e4950e433735", alterId: 0, cipher: "auto", udp: true, tls: true, servername: "xmfhlpy.com"}
+  - {name: "ProxyRift 193", server: "2.31.216.133", port: 8080, type: "vless", udp: true, tls: true, servername: "direct.tkteam-shop.com", uuid: "d10ea503-b527-4b00-8636-bdf5d44845af", flow: "xtls-rprx-vision"}
+  - {name: "📲13@oneclickvpnkeys", type: "hysteria2", server: "128.254.186.38", port: 13337, password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe", udp: true, sni: "mother-earth.fyi"}
 proxy-groups:
   - name: "🚀 选择"
     type: select
@@ -211,617 +211,617 @@ proxy-groups:
       - "♻️ 自动"
       - "🔯 故障"
       - "DIRECT"
-      - "VMESS-64ms-005"
-      - "🇺🇸US_3|171KB/s|A004-260618"
-      - "@SylphNet | 1405-09-19 #56"
-      - "VMESS-134ms-020"
-      - "BIN ✓ verified 10.12 11:13 UTC · HY2 1"
-      - "VLESS-81ms-008"
-      - "ProxyRift 489"
-      - "سرور رایگان و پرسرعت: v2rayvpno@"
-      - "VLESS-103ms-011"
-      - "@FarazV2ray"
-      - "VLESS-99ms-010"
-      - "vmess-1957196933"
-      - "vless-2070516893"
-      - "🇺🇸240031 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "FREE-CA-au-db073b"
-      - "FREE-US-au-652b48"
-      - "vless-1827153006"
-      - "FREE-US-au-c3f311"
-      - "🇺🇸US_13_@Surfboardv2ray"
-      - "@fastkanfig"
-      - "FREE-US-au-745f50"
-      - "vmess-1958678636"
-      - "FREE-CA-au-baa780"
-      - "VMESS-146ms-029"
-      - "VLESS-129ms-018"
-      - "VLESS-145ms-027"
-      - "🔵@chillguy_vpn"
-      - "FREE-US-au-d30e2e"
-      - "🇺🇸US_3_@Surfboardv2ray"
-      - "FREE-US-au-0a1d69"
-      - "vless-1827152587"
-      - "VLESS-3686ms-318"
-      - "🇺🇸US_30_@Surfboardv2ray"
-      - "🇺🇸US_4_@Surfboardv2ray"
-      - "🇺🇸US_1_@Surfboardv2ray"
-      - "VLESS-234ms-043"
-      - "@SylphNet | 1405-09-19 #195"
-      - "VMESS-240ms-044"
-      - "ProxyRift 1608"
-      - "VLESS-265ms-047"
-      - "@SylphNet | 1405-09-19 #13"
-      - "VMESS-577ms-169"
-      - "ProxyRift 1856"
-      - "hysteria2-2062910528"
-      - "@SylphNet | 1405-09-19 #33"
-      - "FREE-US-au-d82b83"
-      - "@SylphNet | 1405-09-19 #69"
-      - "FREE-US-au-f6fd97"
-      - "FREE-US-au-e73608"
-      - "FREE-US-au-a27e6a"
+      - "🇺🇸 153 - US - VMess - 48111"
+      - "ProxyRift 376"
+      - "ProxyRift 1711"
+      - "By EbraSha 🦈"
+      - "🇺🇸 65 - US - VMess/WS - 20244"
+      - "ProxyRift 1535"
       - "FREE-US-au-915d05"
-      - "ProxyRift 1866"
-      - "@SylphNet | 1405-09-19 #36"
-      - "@SylphNet | 1405-09-19 #82"
-      - "@SylphNet | 1405-09-19 #103"
-      - "hysteria2-1827145430"
-      - "@SylphNet | 1405-09-19 #26"
-      - "@SylphNet | 1405-09-19 #9"
-      - "VLESS-332ms-054"
-      - "ProxyRift 616"
-      - "ProxyRift 1091"
-      - "ProxyRift 562"
-      - "hysteria2-1903638912"
-      - "hysteria2-2049997487"
-      - "@SylphNet | 1405-09-19 #19"
-      - "ProxyRift 312"
-      - "vmess-1958499671"
-      - "@SylphNet | 1405-09-19 #24"
-      - "VLESS-394ms-072"
-      - "ProxyRift 556"
-      - "hysteria2-1854026574"
-      - "hysteria2-2068133692"
-      - "VLESS-386ms-065"
-      - "🇩🇪 113 - DE - VMess/WS - 7777"
-      - "vless-2066778767"
-      - "hysteria2-2071804311"
-      - "@SylphNet | 1405-09-19 #41"
-      - "@SylphNet | 1405-09-19 #10"
-      - "ProxyRift 1107"
-      - "@SylphNet | 1405-09-19 #30"
-      - "VLESS-391ms-070"
-      - "کانفیگ"
-      - "hysteria2-1827145246"
-      - "VLESS-405ms-079"
-      - "@SylphNet | 1405-09-19 #20"
-      - "@SylphNet | 1405-09-19 #7"
-      - "vless-1827150799"
-      - "VMESS-401ms-076"
-      - "VLESS-425ms-095"
-      - "@SylphNet | 1405-09-19 #29"
-      - "vless-1827153253"
-      - "@SylphNet | 1405-09-19 #63"
-      - "TROJAN-427ms-096"
-      - "@SylphNet | 1405-09-19 #5"
-      - "@SylphNet | 1405-09-19 #14"
-      - "🇨🇦241145 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "VLESS-420ms-091"
-      - "VLESS-392ms-071"
-      - "@SylphNet | 1405-09-19 #21"
-      - "@SylphNet | 1405-09-19 #50"
-      - "hysteria2-2071819597"
-      - "🏳 XX | 🔴2067ms | ermaozi-212"
-      - "VLESS-432ms-100"
-      - "FREE-CH-au-9fab88"
-      - "VLESS-421ms-092"
-      - "VLESS-424ms-094"
-      - "vless-1827154832"
-      - "VLESS-444ms-109"
-      - "VLESS-490ms-127"
-      - "@SylphNet | 1405-09-19 #201"
-      - "@SylphNet | 1405-09-19 #18"
-      - "VLESS-449ms-112"
-      - "ProxyRift 1550"
-      - "ProxyRift 1176"
-      - "🇸🇪 瑞典_01 - v2raydog.com"
-      - "VLESS-457ms-115"
-      - "Channel : @Daily_Configs"
-      - "@SylphNet | 1405-09-19 #61"
-      - "VLESS-485ms-124"
-      - "ProxyRift 1303"
-      - "🇺🇸"
-      - "ProxyRift 1143"
-      - "vless-2040427848"
-      - "@SylphNet | 1405-09-19 #16"
-      - "ProxyRift 1776"
-      - "VLESS-515ms-143"
-      - "VLESS-596ms-176"
-      - "VLESS-477ms-120"
-      - "VLESS-837ms-225"
-      - "VLESS-7098ms-343"
-      - "@SylphNet | 1405-09-19 #107"
-      - "VLESS-603ms-178"
-      - "@SylphNet | 1405-09-19 #11"
-      - "VLESS-586ms-173"
-      - "vless-1827151292"
-      - "TROJAN-624ms-183"
-      - "ProxyRift 1270"
-      - "VMESS-566ms-166"
-      - "@SylphNet | 1405-09-19 #25"
-      - "VLESS-690ms-204"
-      - "🇺🇸 美国 | USA 3"
-      - "🇧🇾 BY_15"
-      - "ProxyRift 1451"
-      - "ProxyRift 1398"
-      - "ProxyRift 1121"
-      - "@SylphNet | 1405-09-19 #117"
-      - "ProxyRift 1851"
-      - "VLESS-502ms-138"
-      - "TROJAN-800ms-219"
-      - "TROJAN-629ms-186"
-      - "vmess-1958678634"
-      - "VLESS-518ms-145"
-      - "@SylphNet | 1405-09-19 #118"
-      - "VLESS-469ms-117"
-      - "ProxyRift 1228"
-      - "ProxyRift 1434"
-      - "ProxyRift 598"
-      - "VLESS-512ms-142"
-      - "ProxyRift 1297"
-      - "ProxyRift 1300"
-      - "VLESS-1254ms-264"
-      - "@SylphNet | 1405-09-19 #120"
-      - "ProxyRift 1153"
-      - "ProxyRift 1586"
-      - "VLESS-737ms-212"
-      - "VLESS-523ms-148"
-      - "@SylphNet | 1405-09-19 #127"
-      - "🇺🇸 美国 | USA 5"
-      - "BIN ✓ verified 10.12 11:12 UTC · VLESS 5"
-      - "VLESS-532ms-149"
-      - "@SylphNet | 1405-09-19 #64"
-      - "VLESS-1485ms-272"
-      - "VLESS-582ms-171"
-      - "ProxyRift 1726"
-      - "VLESS-550ms-161"
-      - "@SylphNet | 1405-09-19 #167"
-      - "VLESS-1585ms-277"
-      - "ProxyRift 1528"
-      - "YFZ"
-      - "@SylphNet | 1405-09-19 #123"
-      - "VLESS-670ms-199"
-      - "hysteria2-1901880718"
-      - "hysteria2-2068862816"
-      - "vless-1950427481"
-      - "VMESS-550ms-160"
+      - "FREE-US-au-f6fd97"
+      - "FREE-US-au-a27e6a"
+      - "FREE-US-au-e73608"
+      - "🔑 025 🇺🇸 Bounty VPN | @vless_bounty_bot"
+      - "FREE-US-au-d82b83"
+      - "ProxyRift 1371"
+      - "ProxyRift 398"
+      - "ProxyRift 1234"
+      - "By EbraSha 🧿"
+      - "ProxyRift 1250"
+      - "ProxyRift 1467"
+      - "🇺🇸182644"
+      - "🆔ar14n24b 🔒 VL-TCP- ❔ XX 47ms"
+      - "US 🇺🇸 | @Raydikalx | DDAF10"
+      - "vmess-2081189482"
+      - "ProxyRift 1217"
+      - "🔑 070 🇺🇸 Bounty VPN | @vless_bounty_bot"
+      - "ProxyRift 163"
+      - "ProxyRift 414"
+      - "By EbraSha 🪐"
+      - "ProxyRift 077"
+      - "FREE-US-au-0a1d69"
+      - "ProxyRift 004"
+      - "ProxyRift 1149"
+      - "ProxyRift 192"
+      - "ProxyRift 389"
+      - "ProxyRift 032"
       - "ProxyRift 1314"
-      - "ProxyRift 1864"
-      - "ProxyRift 1348"
-      - "VMESS-698ms-207"
-      - "@SylphNet | 1405-09-19 #3"
-      - "ProxyRift 1487"
-      - "TROJAN-589ms-174"
-      - "VLESS-666ms-197"
-      - "VLESS-734ms-210"
-      - "ProxyRift 1368"
-      - "VLESS-1445ms-269"
-      - "ProxyRift 1498"
-      - "hysteria2-1827145136"
-      - "🇫🇷 法国 | FRA 2"
-      - "vmess-1827158786"
+      - "vmess-1961344249"
+      - "ProxyRift 010"
+      - "ProxyRift 104"
+      - "vmess-1975435113"
+      - "vmess-1975435120"
+      - "ProxyRift 378"
+      - "FREE-US-au-c3f311"
+      - "ProxyRift 447"
+      - "ProxyRift 1701"
+      - "ProxyRift 029"
+      - "vless-1854004025"
+      - "ProxyRift 365"
+      - "ProxyRift 141"
+      - "ProxyRift 209"
+      - "ProxyRift 383"
+      - "ProxyRift 155"
+      - "ProxyRift 366"
+      - "ProxyRift 394"
+      - "ProxyRift 033"
+      - "ProxyRift 409"
+      - "ProxyRift 1254"
+      - "ProxyRift 174"
+      - "ProxyRift 105"
+      - "ProxyRift 031"
+      - "ProxyRift 385"
+      - "ProxyRift 395"
+      - "ProxyRift 205"
+      - "ProxyRift 382"
+      - "ProxyRift 1298"
+      - "ProxyRift 078"
+      - "ProxyRift 560"
+      - "ProxyRift 1327"
+      - "ProxyRift 030"
+      - "ProxyRift 093"
+      - "ProxyRift 1133"
+      - "ProxyRift 028"
+      - "FREE-US-au-652b48"
+      - "FREE-US-au-d30e2e"
+      - "ProxyRift 081"
+      - "ProxyRift 377"
+      - "ProxyRift 388"
+      - "FREE-CA-au-db073b"
+      - "ProxyRift 1177"
+      - "FREE-CA-au-baa780"
+      - "ProxyRift 1129"
+      - "ProxyRift 1229"
+      - "ProxyRift 1681"
+      - "ProxyRift 142"
+      - "ProxyRift 006"
+      - "🏁RELAY-188.114.99.137-0411"
+      - "vless-2127756569"
+      - "⚡08"
+      - "FREE-US-au-745f50"
+      - "ProxyRift 016"
+      - "ProxyRift 140"
+      - "ProxyRift 399"
+      - "ProxyRift 561"
+      - "ProxyRift 023"
+      - "Channel id: @ConfigV2RayNG 🇺🇸"
+      - "ProxyRift 1309"
+      - "ProxyRift 1610"
+      - "ProxyRift 459"
+      - "ProxyRift 413"
+      - "ProxyRift 094"
+      - "vless-1853340594"
+      - "ProxyRift 1158"
+      - "ProxyRift 452"
+      - "ProxyRift 1616"
+      - "ProxyRift 1566"
+      - "ProxyRift 533"
+      - "ProxyRift 1624"
+      - "By EbraSha 🥷"
+      - "🏁RELAY-172.67.190.164-0414"
+      - "ProxyRift 1209"
+      - "trojan-2074052222"
+      - "ProxyRift 1473"
+      - "ProxyRift 1644"
+      - "🇰🇷 27 - KR - VMess - 800"
+      - "ProxyRift 1462"
+      - "ProxyRift 1779"
+      - "ProxyRift 1495"
+      - "ProxyRift 1573"
+      - "vless-2134265202"
+      - "ProxyRift 1207"
+      - "ProxyRift 631"
+      - "ProxyRift 1494"
+      - "ProxyRift 605"
+      - "🇺🇸US-🚀@VPNine1"
+      - "By EbraSha 🩸"
+      - "By EbraSha 🛸"
+      - "ProxyRift 1428"
+      - "ProxyRift 757"
+      - "By EbraSha 📱"
+      - "ProxyRift 665"
+      - "ProxyRift 1489"
+      - "By EbraSha 📱-2"
+      - "ProxyRift 217"
+      - "ProxyRift 952"
+      - "ProxyRift 1653"
+      - "ProxyRift 1128"
+      - "ProxyRift 116"
+      - "ProxyRift 567"
+      - "vmess-1961366598"
+      - "ProxyRift 360"
+      - "ProxyRift 730"
+      - "ProxyRift 137"
+      - "ProxyRift 172"
+      - "ProxyRift 1435"
+      - "ProxyRift 129"
+      - "ProxyRift 453"
+      - "ProxyRift 1147"
+      - "ProxyRift 035"
+      - "vless-2144906989"
+      - "vmess-1960827265"
+      - "vless-2136763175"
+      - "🇦🇪AE-🚀@VPNine1"
+      - "ProxyRift 120"
+      - "vmess-2144723644"
+      - "ProxyRift 660"
+      - "vmess-1971566610"
+      - "ProxyRift 1283"
+      - "vless-2125092898"
+      - "ProxyRift 466"
+      - "ProxyRift 1416"
+      - "ProxyRift 170"
+      - "🇫🇷 27 - FR - VMess/TLS - 1270"
+      - "vless-2121641934"
+      - "YFZ"
+      - "ProxyRift 034"
+      - "تو"
+      - "@V2ray_Alpha🦣"
+      - "ProxyRift 679"
+      - "ProxyRift 675"
+      - "ProxyRift 1222"
+      - "ProxyRift 1281"
+      - "🇻🇳[www.v2nodes.com] vless-VN-1... #1"
+      - "🇫🇷 58 - FR - VMess/TLS - 1270"
+      - "FREE-CH-au-9fab88"
+      - "ProxyRift 1500"
+      - "🇫🇷 24 - FR - VMess/TLS - 1270"
+      - "ProxyRift 1361"
+      - "🇫🇷 49 - FR - VMess/TLS - 1270"
+      - "🇫🇷 36 - FR - VMess/TLS - 1270"
+      - "ProxyRift 1181"
+      - "Tel-@ProxyMtAlpha🥚"
+      - "ProxyRift 1146"
+      - "🇳🇱"
+      - "vless-1853341188"
+      - "ProxyRift 680"
+      - "EPODONIOS"
+      - "ProxyRift 1253"
+      - "ProxyRift 1464"
+      - "ProxyRift 1279"
+      - "ProxyRift 1588"
+      - "ProxyRift 154"
+      - "ProxyRift 1003"
+      - "ProxyRift 1156"
+      - "vless-2115525283"
+      - "ProxyRift 182"
+      - "ProxyRift 358"
+      - "vless-2109237940"
+      - "ProxyRift 1414"
+      - "🇫🇷 71 - FR - VMess/TLS - 1270"
+      - "ProxyRift 193"
+      - "📲13@oneclickvpnkeys"
   - name: "♻️ 自动"
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
     proxies:
-      - "VMESS-64ms-005"
-      - "🇺🇸US_3|171KB/s|A004-260618"
-      - "@SylphNet | 1405-09-19 #56"
-      - "VMESS-134ms-020"
-      - "BIN ✓ verified 10.12 11:13 UTC · HY2 1"
-      - "VLESS-81ms-008"
-      - "ProxyRift 489"
-      - "سرور رایگان و پرسرعت: v2rayvpno@"
-      - "VLESS-103ms-011"
-      - "@FarazV2ray"
-      - "VLESS-99ms-010"
-      - "vmess-1957196933"
-      - "vless-2070516893"
-      - "🇺🇸240031 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "FREE-CA-au-db073b"
-      - "FREE-US-au-652b48"
-      - "vless-1827153006"
-      - "FREE-US-au-c3f311"
-      - "🇺🇸US_13_@Surfboardv2ray"
-      - "@fastkanfig"
-      - "FREE-US-au-745f50"
-      - "vmess-1958678636"
-      - "FREE-CA-au-baa780"
-      - "VMESS-146ms-029"
-      - "VLESS-129ms-018"
-      - "VLESS-145ms-027"
-      - "🔵@chillguy_vpn"
-      - "FREE-US-au-d30e2e"
-      - "🇺🇸US_3_@Surfboardv2ray"
-      - "FREE-US-au-0a1d69"
-      - "vless-1827152587"
-      - "VLESS-3686ms-318"
-      - "🇺🇸US_30_@Surfboardv2ray"
-      - "🇺🇸US_4_@Surfboardv2ray"
-      - "🇺🇸US_1_@Surfboardv2ray"
-      - "VLESS-234ms-043"
-      - "@SylphNet | 1405-09-19 #195"
-      - "VMESS-240ms-044"
-      - "ProxyRift 1608"
-      - "VLESS-265ms-047"
-      - "@SylphNet | 1405-09-19 #13"
-      - "VMESS-577ms-169"
-      - "ProxyRift 1856"
-      - "hysteria2-2062910528"
-      - "@SylphNet | 1405-09-19 #33"
-      - "FREE-US-au-d82b83"
-      - "@SylphNet | 1405-09-19 #69"
-      - "FREE-US-au-f6fd97"
-      - "FREE-US-au-e73608"
-      - "FREE-US-au-a27e6a"
+      - "🇺🇸 153 - US - VMess - 48111"
+      - "ProxyRift 376"
+      - "ProxyRift 1711"
+      - "By EbraSha 🦈"
+      - "🇺🇸 65 - US - VMess/WS - 20244"
+      - "ProxyRift 1535"
       - "FREE-US-au-915d05"
-      - "ProxyRift 1866"
-      - "@SylphNet | 1405-09-19 #36"
-      - "@SylphNet | 1405-09-19 #82"
-      - "@SylphNet | 1405-09-19 #103"
-      - "hysteria2-1827145430"
-      - "@SylphNet | 1405-09-19 #26"
-      - "@SylphNet | 1405-09-19 #9"
-      - "VLESS-332ms-054"
-      - "ProxyRift 616"
-      - "ProxyRift 1091"
-      - "ProxyRift 562"
-      - "hysteria2-1903638912"
-      - "hysteria2-2049997487"
-      - "@SylphNet | 1405-09-19 #19"
-      - "ProxyRift 312"
-      - "vmess-1958499671"
-      - "@SylphNet | 1405-09-19 #24"
-      - "VLESS-394ms-072"
-      - "ProxyRift 556"
-      - "hysteria2-1854026574"
-      - "hysteria2-2068133692"
-      - "VLESS-386ms-065"
-      - "🇩🇪 113 - DE - VMess/WS - 7777"
-      - "vless-2066778767"
-      - "hysteria2-2071804311"
-      - "@SylphNet | 1405-09-19 #41"
-      - "@SylphNet | 1405-09-19 #10"
-      - "ProxyRift 1107"
-      - "@SylphNet | 1405-09-19 #30"
-      - "VLESS-391ms-070"
-      - "کانفیگ"
-      - "hysteria2-1827145246"
-      - "VLESS-405ms-079"
-      - "@SylphNet | 1405-09-19 #20"
-      - "@SylphNet | 1405-09-19 #7"
-      - "vless-1827150799"
-      - "VMESS-401ms-076"
-      - "VLESS-425ms-095"
-      - "@SylphNet | 1405-09-19 #29"
-      - "vless-1827153253"
-      - "@SylphNet | 1405-09-19 #63"
-      - "TROJAN-427ms-096"
-      - "@SylphNet | 1405-09-19 #5"
-      - "@SylphNet | 1405-09-19 #14"
-      - "🇨🇦241145 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "VLESS-420ms-091"
-      - "VLESS-392ms-071"
-      - "@SylphNet | 1405-09-19 #21"
-      - "@SylphNet | 1405-09-19 #50"
-      - "hysteria2-2071819597"
-      - "🏳 XX | 🔴2067ms | ermaozi-212"
-      - "VLESS-432ms-100"
-      - "FREE-CH-au-9fab88"
-      - "VLESS-421ms-092"
-      - "VLESS-424ms-094"
-      - "vless-1827154832"
-      - "VLESS-444ms-109"
-      - "VLESS-490ms-127"
-      - "@SylphNet | 1405-09-19 #201"
-      - "@SylphNet | 1405-09-19 #18"
-      - "VLESS-449ms-112"
-      - "ProxyRift 1550"
-      - "ProxyRift 1176"
-      - "🇸🇪 瑞典_01 - v2raydog.com"
-      - "VLESS-457ms-115"
-      - "Channel : @Daily_Configs"
-      - "@SylphNet | 1405-09-19 #61"
-      - "VLESS-485ms-124"
-      - "ProxyRift 1303"
-      - "🇺🇸"
-      - "ProxyRift 1143"
-      - "vless-2040427848"
-      - "@SylphNet | 1405-09-19 #16"
-      - "ProxyRift 1776"
-      - "VLESS-515ms-143"
-      - "VLESS-596ms-176"
-      - "VLESS-477ms-120"
-      - "VLESS-837ms-225"
-      - "VLESS-7098ms-343"
-      - "@SylphNet | 1405-09-19 #107"
-      - "VLESS-603ms-178"
-      - "@SylphNet | 1405-09-19 #11"
-      - "VLESS-586ms-173"
-      - "vless-1827151292"
-      - "TROJAN-624ms-183"
-      - "ProxyRift 1270"
-      - "VMESS-566ms-166"
-      - "@SylphNet | 1405-09-19 #25"
-      - "VLESS-690ms-204"
-      - "🇺🇸 美国 | USA 3"
-      - "🇧🇾 BY_15"
-      - "ProxyRift 1451"
-      - "ProxyRift 1398"
-      - "ProxyRift 1121"
-      - "@SylphNet | 1405-09-19 #117"
-      - "ProxyRift 1851"
-      - "VLESS-502ms-138"
-      - "TROJAN-800ms-219"
-      - "TROJAN-629ms-186"
-      - "vmess-1958678634"
-      - "VLESS-518ms-145"
-      - "@SylphNet | 1405-09-19 #118"
-      - "VLESS-469ms-117"
-      - "ProxyRift 1228"
-      - "ProxyRift 1434"
-      - "ProxyRift 598"
-      - "VLESS-512ms-142"
-      - "ProxyRift 1297"
-      - "ProxyRift 1300"
-      - "VLESS-1254ms-264"
-      - "@SylphNet | 1405-09-19 #120"
-      - "ProxyRift 1153"
-      - "ProxyRift 1586"
-      - "VLESS-737ms-212"
-      - "VLESS-523ms-148"
-      - "@SylphNet | 1405-09-19 #127"
-      - "🇺🇸 美国 | USA 5"
-      - "BIN ✓ verified 10.12 11:12 UTC · VLESS 5"
-      - "VLESS-532ms-149"
-      - "@SylphNet | 1405-09-19 #64"
-      - "VLESS-1485ms-272"
-      - "VLESS-582ms-171"
-      - "ProxyRift 1726"
-      - "VLESS-550ms-161"
-      - "@SylphNet | 1405-09-19 #167"
-      - "VLESS-1585ms-277"
-      - "ProxyRift 1528"
-      - "YFZ"
-      - "@SylphNet | 1405-09-19 #123"
-      - "VLESS-670ms-199"
-      - "hysteria2-1901880718"
-      - "hysteria2-2068862816"
-      - "vless-1950427481"
-      - "VMESS-550ms-160"
+      - "FREE-US-au-f6fd97"
+      - "FREE-US-au-a27e6a"
+      - "FREE-US-au-e73608"
+      - "🔑 025 🇺🇸 Bounty VPN | @vless_bounty_bot"
+      - "FREE-US-au-d82b83"
+      - "ProxyRift 1371"
+      - "ProxyRift 398"
+      - "ProxyRift 1234"
+      - "By EbraSha 🧿"
+      - "ProxyRift 1250"
+      - "ProxyRift 1467"
+      - "🇺🇸182644"
+      - "🆔ar14n24b 🔒 VL-TCP- ❔ XX 47ms"
+      - "US 🇺🇸 | @Raydikalx | DDAF10"
+      - "vmess-2081189482"
+      - "ProxyRift 1217"
+      - "🔑 070 🇺🇸 Bounty VPN | @vless_bounty_bot"
+      - "ProxyRift 163"
+      - "ProxyRift 414"
+      - "By EbraSha 🪐"
+      - "ProxyRift 077"
+      - "FREE-US-au-0a1d69"
+      - "ProxyRift 004"
+      - "ProxyRift 1149"
+      - "ProxyRift 192"
+      - "ProxyRift 389"
+      - "ProxyRift 032"
       - "ProxyRift 1314"
-      - "ProxyRift 1864"
-      - "ProxyRift 1348"
-      - "VMESS-698ms-207"
-      - "@SylphNet | 1405-09-19 #3"
-      - "ProxyRift 1487"
-      - "TROJAN-589ms-174"
-      - "VLESS-666ms-197"
-      - "VLESS-734ms-210"
-      - "ProxyRift 1368"
-      - "VLESS-1445ms-269"
-      - "ProxyRift 1498"
-      - "hysteria2-1827145136"
-      - "🇫🇷 法国 | FRA 2"
-      - "vmess-1827158786"
+      - "vmess-1961344249"
+      - "ProxyRift 010"
+      - "ProxyRift 104"
+      - "vmess-1975435113"
+      - "vmess-1975435120"
+      - "ProxyRift 378"
+      - "FREE-US-au-c3f311"
+      - "ProxyRift 447"
+      - "ProxyRift 1701"
+      - "ProxyRift 029"
+      - "vless-1854004025"
+      - "ProxyRift 365"
+      - "ProxyRift 141"
+      - "ProxyRift 209"
+      - "ProxyRift 383"
+      - "ProxyRift 155"
+      - "ProxyRift 366"
+      - "ProxyRift 394"
+      - "ProxyRift 033"
+      - "ProxyRift 409"
+      - "ProxyRift 1254"
+      - "ProxyRift 174"
+      - "ProxyRift 105"
+      - "ProxyRift 031"
+      - "ProxyRift 385"
+      - "ProxyRift 395"
+      - "ProxyRift 205"
+      - "ProxyRift 382"
+      - "ProxyRift 1298"
+      - "ProxyRift 078"
+      - "ProxyRift 560"
+      - "ProxyRift 1327"
+      - "ProxyRift 030"
+      - "ProxyRift 093"
+      - "ProxyRift 1133"
+      - "ProxyRift 028"
+      - "FREE-US-au-652b48"
+      - "FREE-US-au-d30e2e"
+      - "ProxyRift 081"
+      - "ProxyRift 377"
+      - "ProxyRift 388"
+      - "FREE-CA-au-db073b"
+      - "ProxyRift 1177"
+      - "FREE-CA-au-baa780"
+      - "ProxyRift 1129"
+      - "ProxyRift 1229"
+      - "ProxyRift 1681"
+      - "ProxyRift 142"
+      - "ProxyRift 006"
+      - "🏁RELAY-188.114.99.137-0411"
+      - "vless-2127756569"
+      - "⚡08"
+      - "FREE-US-au-745f50"
+      - "ProxyRift 016"
+      - "ProxyRift 140"
+      - "ProxyRift 399"
+      - "ProxyRift 561"
+      - "ProxyRift 023"
+      - "Channel id: @ConfigV2RayNG 🇺🇸"
+      - "ProxyRift 1309"
+      - "ProxyRift 1610"
+      - "ProxyRift 459"
+      - "ProxyRift 413"
+      - "ProxyRift 094"
+      - "vless-1853340594"
+      - "ProxyRift 1158"
+      - "ProxyRift 452"
+      - "ProxyRift 1616"
+      - "ProxyRift 1566"
+      - "ProxyRift 533"
+      - "ProxyRift 1624"
+      - "By EbraSha 🥷"
+      - "🏁RELAY-172.67.190.164-0414"
+      - "ProxyRift 1209"
+      - "trojan-2074052222"
+      - "ProxyRift 1473"
+      - "ProxyRift 1644"
+      - "🇰🇷 27 - KR - VMess - 800"
+      - "ProxyRift 1462"
+      - "ProxyRift 1779"
+      - "ProxyRift 1495"
+      - "ProxyRift 1573"
+      - "vless-2134265202"
+      - "ProxyRift 1207"
+      - "ProxyRift 631"
+      - "ProxyRift 1494"
+      - "ProxyRift 605"
+      - "🇺🇸US-🚀@VPNine1"
+      - "By EbraSha 🩸"
+      - "By EbraSha 🛸"
+      - "ProxyRift 1428"
+      - "ProxyRift 757"
+      - "By EbraSha 📱"
+      - "ProxyRift 665"
+      - "ProxyRift 1489"
+      - "By EbraSha 📱-2"
+      - "ProxyRift 217"
+      - "ProxyRift 952"
+      - "ProxyRift 1653"
+      - "ProxyRift 1128"
+      - "ProxyRift 116"
+      - "ProxyRift 567"
+      - "vmess-1961366598"
+      - "ProxyRift 360"
+      - "ProxyRift 730"
+      - "ProxyRift 137"
+      - "ProxyRift 172"
+      - "ProxyRift 1435"
+      - "ProxyRift 129"
+      - "ProxyRift 453"
+      - "ProxyRift 1147"
+      - "ProxyRift 035"
+      - "vless-2144906989"
+      - "vmess-1960827265"
+      - "vless-2136763175"
+      - "🇦🇪AE-🚀@VPNine1"
+      - "ProxyRift 120"
+      - "vmess-2144723644"
+      - "ProxyRift 660"
+      - "vmess-1971566610"
+      - "ProxyRift 1283"
+      - "vless-2125092898"
+      - "ProxyRift 466"
+      - "ProxyRift 1416"
+      - "ProxyRift 170"
+      - "🇫🇷 27 - FR - VMess/TLS - 1270"
+      - "vless-2121641934"
+      - "YFZ"
+      - "ProxyRift 034"
+      - "تو"
+      - "@V2ray_Alpha🦣"
+      - "ProxyRift 679"
+      - "ProxyRift 675"
+      - "ProxyRift 1222"
+      - "ProxyRift 1281"
+      - "🇻🇳[www.v2nodes.com] vless-VN-1... #1"
+      - "🇫🇷 58 - FR - VMess/TLS - 1270"
+      - "FREE-CH-au-9fab88"
+      - "ProxyRift 1500"
+      - "🇫🇷 24 - FR - VMess/TLS - 1270"
+      - "ProxyRift 1361"
+      - "🇫🇷 49 - FR - VMess/TLS - 1270"
+      - "🇫🇷 36 - FR - VMess/TLS - 1270"
+      - "ProxyRift 1181"
+      - "Tel-@ProxyMtAlpha🥚"
+      - "ProxyRift 1146"
+      - "🇳🇱"
+      - "vless-1853341188"
+      - "ProxyRift 680"
+      - "EPODONIOS"
+      - "ProxyRift 1253"
+      - "ProxyRift 1464"
+      - "ProxyRift 1279"
+      - "ProxyRift 1588"
+      - "ProxyRift 154"
+      - "ProxyRift 1003"
+      - "ProxyRift 1156"
+      - "vless-2115525283"
+      - "ProxyRift 182"
+      - "ProxyRift 358"
+      - "vless-2109237940"
+      - "ProxyRift 1414"
+      - "🇫🇷 71 - FR - VMess/TLS - 1270"
+      - "ProxyRift 193"
+      - "📲13@oneclickvpnkeys"
   - name: "🔯 故障"
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 120
     proxies:
-      - "VMESS-64ms-005"
-      - "🇺🇸US_3|171KB/s|A004-260618"
-      - "@SylphNet | 1405-09-19 #56"
-      - "VMESS-134ms-020"
-      - "BIN ✓ verified 10.12 11:13 UTC · HY2 1"
-      - "VLESS-81ms-008"
-      - "ProxyRift 489"
-      - "سرور رایگان و پرسرعت: v2rayvpno@"
-      - "VLESS-103ms-011"
-      - "@FarazV2ray"
-      - "VLESS-99ms-010"
-      - "vmess-1957196933"
-      - "vless-2070516893"
-      - "🇺🇸240031 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "FREE-CA-au-db073b"
-      - "FREE-US-au-652b48"
-      - "vless-1827153006"
-      - "FREE-US-au-c3f311"
-      - "🇺🇸US_13_@Surfboardv2ray"
-      - "@fastkanfig"
-      - "FREE-US-au-745f50"
-      - "vmess-1958678636"
-      - "FREE-CA-au-baa780"
-      - "VMESS-146ms-029"
-      - "VLESS-129ms-018"
-      - "VLESS-145ms-027"
-      - "🔵@chillguy_vpn"
-      - "FREE-US-au-d30e2e"
-      - "🇺🇸US_3_@Surfboardv2ray"
-      - "FREE-US-au-0a1d69"
-      - "vless-1827152587"
-      - "VLESS-3686ms-318"
-      - "🇺🇸US_30_@Surfboardv2ray"
-      - "🇺🇸US_4_@Surfboardv2ray"
-      - "🇺🇸US_1_@Surfboardv2ray"
-      - "VLESS-234ms-043"
-      - "@SylphNet | 1405-09-19 #195"
-      - "VMESS-240ms-044"
-      - "ProxyRift 1608"
-      - "VLESS-265ms-047"
-      - "@SylphNet | 1405-09-19 #13"
-      - "VMESS-577ms-169"
-      - "ProxyRift 1856"
-      - "hysteria2-2062910528"
-      - "@SylphNet | 1405-09-19 #33"
-      - "FREE-US-au-d82b83"
-      - "@SylphNet | 1405-09-19 #69"
-      - "FREE-US-au-f6fd97"
-      - "FREE-US-au-e73608"
-      - "FREE-US-au-a27e6a"
+      - "🇺🇸 153 - US - VMess - 48111"
+      - "ProxyRift 376"
+      - "ProxyRift 1711"
+      - "By EbraSha 🦈"
+      - "🇺🇸 65 - US - VMess/WS - 20244"
+      - "ProxyRift 1535"
       - "FREE-US-au-915d05"
-      - "ProxyRift 1866"
-      - "@SylphNet | 1405-09-19 #36"
-      - "@SylphNet | 1405-09-19 #82"
-      - "@SylphNet | 1405-09-19 #103"
-      - "hysteria2-1827145430"
-      - "@SylphNet | 1405-09-19 #26"
-      - "@SylphNet | 1405-09-19 #9"
-      - "VLESS-332ms-054"
-      - "ProxyRift 616"
-      - "ProxyRift 1091"
-      - "ProxyRift 562"
-      - "hysteria2-1903638912"
-      - "hysteria2-2049997487"
-      - "@SylphNet | 1405-09-19 #19"
-      - "ProxyRift 312"
-      - "vmess-1958499671"
-      - "@SylphNet | 1405-09-19 #24"
-      - "VLESS-394ms-072"
-      - "ProxyRift 556"
-      - "hysteria2-1854026574"
-      - "hysteria2-2068133692"
-      - "VLESS-386ms-065"
-      - "🇩🇪 113 - DE - VMess/WS - 7777"
-      - "vless-2066778767"
-      - "hysteria2-2071804311"
-      - "@SylphNet | 1405-09-19 #41"
-      - "@SylphNet | 1405-09-19 #10"
-      - "ProxyRift 1107"
-      - "@SylphNet | 1405-09-19 #30"
-      - "VLESS-391ms-070"
-      - "کانفیگ"
-      - "hysteria2-1827145246"
-      - "VLESS-405ms-079"
-      - "@SylphNet | 1405-09-19 #20"
-      - "@SylphNet | 1405-09-19 #7"
-      - "vless-1827150799"
-      - "VMESS-401ms-076"
-      - "VLESS-425ms-095"
-      - "@SylphNet | 1405-09-19 #29"
-      - "vless-1827153253"
-      - "@SylphNet | 1405-09-19 #63"
-      - "TROJAN-427ms-096"
-      - "@SylphNet | 1405-09-19 #5"
-      - "@SylphNet | 1405-09-19 #14"
-      - "🇨🇦241145 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "VLESS-420ms-091"
-      - "VLESS-392ms-071"
-      - "@SylphNet | 1405-09-19 #21"
-      - "@SylphNet | 1405-09-19 #50"
-      - "hysteria2-2071819597"
-      - "🏳 XX | 🔴2067ms | ermaozi-212"
-      - "VLESS-432ms-100"
-      - "FREE-CH-au-9fab88"
-      - "VLESS-421ms-092"
-      - "VLESS-424ms-094"
-      - "vless-1827154832"
-      - "VLESS-444ms-109"
-      - "VLESS-490ms-127"
-      - "@SylphNet | 1405-09-19 #201"
-      - "@SylphNet | 1405-09-19 #18"
-      - "VLESS-449ms-112"
-      - "ProxyRift 1550"
-      - "ProxyRift 1176"
-      - "🇸🇪 瑞典_01 - v2raydog.com"
-      - "VLESS-457ms-115"
-      - "Channel : @Daily_Configs"
-      - "@SylphNet | 1405-09-19 #61"
-      - "VLESS-485ms-124"
-      - "ProxyRift 1303"
-      - "🇺🇸"
-      - "ProxyRift 1143"
-      - "vless-2040427848"
-      - "@SylphNet | 1405-09-19 #16"
-      - "ProxyRift 1776"
-      - "VLESS-515ms-143"
-      - "VLESS-596ms-176"
-      - "VLESS-477ms-120"
-      - "VLESS-837ms-225"
-      - "VLESS-7098ms-343"
-      - "@SylphNet | 1405-09-19 #107"
-      - "VLESS-603ms-178"
-      - "@SylphNet | 1405-09-19 #11"
-      - "VLESS-586ms-173"
-      - "vless-1827151292"
-      - "TROJAN-624ms-183"
-      - "ProxyRift 1270"
-      - "VMESS-566ms-166"
-      - "@SylphNet | 1405-09-19 #25"
-      - "VLESS-690ms-204"
-      - "🇺🇸 美国 | USA 3"
-      - "🇧🇾 BY_15"
-      - "ProxyRift 1451"
-      - "ProxyRift 1398"
-      - "ProxyRift 1121"
-      - "@SylphNet | 1405-09-19 #117"
-      - "ProxyRift 1851"
-      - "VLESS-502ms-138"
-      - "TROJAN-800ms-219"
-      - "TROJAN-629ms-186"
-      - "vmess-1958678634"
-      - "VLESS-518ms-145"
-      - "@SylphNet | 1405-09-19 #118"
-      - "VLESS-469ms-117"
-      - "ProxyRift 1228"
-      - "ProxyRift 1434"
-      - "ProxyRift 598"
-      - "VLESS-512ms-142"
-      - "ProxyRift 1297"
-      - "ProxyRift 1300"
-      - "VLESS-1254ms-264"
-      - "@SylphNet | 1405-09-19 #120"
-      - "ProxyRift 1153"
-      - "ProxyRift 1586"
-      - "VLESS-737ms-212"
-      - "VLESS-523ms-148"
-      - "@SylphNet | 1405-09-19 #127"
-      - "🇺🇸 美国 | USA 5"
-      - "BIN ✓ verified 10.12 11:12 UTC · VLESS 5"
-      - "VLESS-532ms-149"
-      - "@SylphNet | 1405-09-19 #64"
-      - "VLESS-1485ms-272"
-      - "VLESS-582ms-171"
-      - "ProxyRift 1726"
-      - "VLESS-550ms-161"
-      - "@SylphNet | 1405-09-19 #167"
-      - "VLESS-1585ms-277"
-      - "ProxyRift 1528"
-      - "YFZ"
-      - "@SylphNet | 1405-09-19 #123"
-      - "VLESS-670ms-199"
-      - "hysteria2-1901880718"
-      - "hysteria2-2068862816"
-      - "vless-1950427481"
-      - "VMESS-550ms-160"
+      - "FREE-US-au-f6fd97"
+      - "FREE-US-au-a27e6a"
+      - "FREE-US-au-e73608"
+      - "🔑 025 🇺🇸 Bounty VPN | @vless_bounty_bot"
+      - "FREE-US-au-d82b83"
+      - "ProxyRift 1371"
+      - "ProxyRift 398"
+      - "ProxyRift 1234"
+      - "By EbraSha 🧿"
+      - "ProxyRift 1250"
+      - "ProxyRift 1467"
+      - "🇺🇸182644"
+      - "🆔ar14n24b 🔒 VL-TCP- ❔ XX 47ms"
+      - "US 🇺🇸 | @Raydikalx | DDAF10"
+      - "vmess-2081189482"
+      - "ProxyRift 1217"
+      - "🔑 070 🇺🇸 Bounty VPN | @vless_bounty_bot"
+      - "ProxyRift 163"
+      - "ProxyRift 414"
+      - "By EbraSha 🪐"
+      - "ProxyRift 077"
+      - "FREE-US-au-0a1d69"
+      - "ProxyRift 004"
+      - "ProxyRift 1149"
+      - "ProxyRift 192"
+      - "ProxyRift 389"
+      - "ProxyRift 032"
       - "ProxyRift 1314"
-      - "ProxyRift 1864"
-      - "ProxyRift 1348"
-      - "VMESS-698ms-207"
-      - "@SylphNet | 1405-09-19 #3"
-      - "ProxyRift 1487"
-      - "TROJAN-589ms-174"
-      - "VLESS-666ms-197"
-      - "VLESS-734ms-210"
-      - "ProxyRift 1368"
-      - "VLESS-1445ms-269"
-      - "ProxyRift 1498"
-      - "hysteria2-1827145136"
-      - "🇫🇷 法国 | FRA 2"
-      - "vmess-1827158786"
+      - "vmess-1961344249"
+      - "ProxyRift 010"
+      - "ProxyRift 104"
+      - "vmess-1975435113"
+      - "vmess-1975435120"
+      - "ProxyRift 378"
+      - "FREE-US-au-c3f311"
+      - "ProxyRift 447"
+      - "ProxyRift 1701"
+      - "ProxyRift 029"
+      - "vless-1854004025"
+      - "ProxyRift 365"
+      - "ProxyRift 141"
+      - "ProxyRift 209"
+      - "ProxyRift 383"
+      - "ProxyRift 155"
+      - "ProxyRift 366"
+      - "ProxyRift 394"
+      - "ProxyRift 033"
+      - "ProxyRift 409"
+      - "ProxyRift 1254"
+      - "ProxyRift 174"
+      - "ProxyRift 105"
+      - "ProxyRift 031"
+      - "ProxyRift 385"
+      - "ProxyRift 395"
+      - "ProxyRift 205"
+      - "ProxyRift 382"
+      - "ProxyRift 1298"
+      - "ProxyRift 078"
+      - "ProxyRift 560"
+      - "ProxyRift 1327"
+      - "ProxyRift 030"
+      - "ProxyRift 093"
+      - "ProxyRift 1133"
+      - "ProxyRift 028"
+      - "FREE-US-au-652b48"
+      - "FREE-US-au-d30e2e"
+      - "ProxyRift 081"
+      - "ProxyRift 377"
+      - "ProxyRift 388"
+      - "FREE-CA-au-db073b"
+      - "ProxyRift 1177"
+      - "FREE-CA-au-baa780"
+      - "ProxyRift 1129"
+      - "ProxyRift 1229"
+      - "ProxyRift 1681"
+      - "ProxyRift 142"
+      - "ProxyRift 006"
+      - "🏁RELAY-188.114.99.137-0411"
+      - "vless-2127756569"
+      - "⚡08"
+      - "FREE-US-au-745f50"
+      - "ProxyRift 016"
+      - "ProxyRift 140"
+      - "ProxyRift 399"
+      - "ProxyRift 561"
+      - "ProxyRift 023"
+      - "Channel id: @ConfigV2RayNG 🇺🇸"
+      - "ProxyRift 1309"
+      - "ProxyRift 1610"
+      - "ProxyRift 459"
+      - "ProxyRift 413"
+      - "ProxyRift 094"
+      - "vless-1853340594"
+      - "ProxyRift 1158"
+      - "ProxyRift 452"
+      - "ProxyRift 1616"
+      - "ProxyRift 1566"
+      - "ProxyRift 533"
+      - "ProxyRift 1624"
+      - "By EbraSha 🥷"
+      - "🏁RELAY-172.67.190.164-0414"
+      - "ProxyRift 1209"
+      - "trojan-2074052222"
+      - "ProxyRift 1473"
+      - "ProxyRift 1644"
+      - "🇰🇷 27 - KR - VMess - 800"
+      - "ProxyRift 1462"
+      - "ProxyRift 1779"
+      - "ProxyRift 1495"
+      - "ProxyRift 1573"
+      - "vless-2134265202"
+      - "ProxyRift 1207"
+      - "ProxyRift 631"
+      - "ProxyRift 1494"
+      - "ProxyRift 605"
+      - "🇺🇸US-🚀@VPNine1"
+      - "By EbraSha 🩸"
+      - "By EbraSha 🛸"
+      - "ProxyRift 1428"
+      - "ProxyRift 757"
+      - "By EbraSha 📱"
+      - "ProxyRift 665"
+      - "ProxyRift 1489"
+      - "By EbraSha 📱-2"
+      - "ProxyRift 217"
+      - "ProxyRift 952"
+      - "ProxyRift 1653"
+      - "ProxyRift 1128"
+      - "ProxyRift 116"
+      - "ProxyRift 567"
+      - "vmess-1961366598"
+      - "ProxyRift 360"
+      - "ProxyRift 730"
+      - "ProxyRift 137"
+      - "ProxyRift 172"
+      - "ProxyRift 1435"
+      - "ProxyRift 129"
+      - "ProxyRift 453"
+      - "ProxyRift 1147"
+      - "ProxyRift 035"
+      - "vless-2144906989"
+      - "vmess-1960827265"
+      - "vless-2136763175"
+      - "🇦🇪AE-🚀@VPNine1"
+      - "ProxyRift 120"
+      - "vmess-2144723644"
+      - "ProxyRift 660"
+      - "vmess-1971566610"
+      - "ProxyRift 1283"
+      - "vless-2125092898"
+      - "ProxyRift 466"
+      - "ProxyRift 1416"
+      - "ProxyRift 170"
+      - "🇫🇷 27 - FR - VMess/TLS - 1270"
+      - "vless-2121641934"
+      - "YFZ"
+      - "ProxyRift 034"
+      - "تو"
+      - "@V2ray_Alpha🦣"
+      - "ProxyRift 679"
+      - "ProxyRift 675"
+      - "ProxyRift 1222"
+      - "ProxyRift 1281"
+      - "🇻🇳[www.v2nodes.com] vless-VN-1... #1"
+      - "🇫🇷 58 - FR - VMess/TLS - 1270"
+      - "FREE-CH-au-9fab88"
+      - "ProxyRift 1500"
+      - "🇫🇷 24 - FR - VMess/TLS - 1270"
+      - "ProxyRift 1361"
+      - "🇫🇷 49 - FR - VMess/TLS - 1270"
+      - "🇫🇷 36 - FR - VMess/TLS - 1270"
+      - "ProxyRift 1181"
+      - "Tel-@ProxyMtAlpha🥚"
+      - "ProxyRift 1146"
+      - "🇳🇱"
+      - "vless-1853341188"
+      - "ProxyRift 680"
+      - "EPODONIOS"
+      - "ProxyRift 1253"
+      - "ProxyRift 1464"
+      - "ProxyRift 1279"
+      - "ProxyRift 1588"
+      - "ProxyRift 154"
+      - "ProxyRift 1003"
+      - "ProxyRift 1156"
+      - "vless-2115525283"
+      - "ProxyRift 182"
+      - "ProxyRift 358"
+      - "vless-2109237940"
+      - "ProxyRift 1414"
+      - "🇫🇷 71 - FR - VMess/TLS - 1270"
+      - "ProxyRift 193"
+      - "📲13@oneclickvpnkeys"
   - name: "🎯 直连"
     type: select
     proxies:
@@ -840,206 +840,206 @@ proxy-groups:
       - "🎯 直连"
       - "♻️ 自动"
       - "🔯 故障"
-      - "VMESS-64ms-005"
-      - "🇺🇸US_3|171KB/s|A004-260618"
-      - "@SylphNet | 1405-09-19 #56"
-      - "VMESS-134ms-020"
-      - "BIN ✓ verified 10.12 11:13 UTC · HY2 1"
-      - "VLESS-81ms-008"
-      - "ProxyRift 489"
-      - "سرور رایگان و پرسرعت: v2rayvpno@"
-      - "VLESS-103ms-011"
-      - "@FarazV2ray"
-      - "VLESS-99ms-010"
-      - "vmess-1957196933"
-      - "vless-2070516893"
-      - "🇺🇸240031 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "FREE-CA-au-db073b"
-      - "FREE-US-au-652b48"
-      - "vless-1827153006"
-      - "FREE-US-au-c3f311"
-      - "🇺🇸US_13_@Surfboardv2ray"
-      - "@fastkanfig"
-      - "FREE-US-au-745f50"
-      - "vmess-1958678636"
-      - "FREE-CA-au-baa780"
-      - "VMESS-146ms-029"
-      - "VLESS-129ms-018"
-      - "VLESS-145ms-027"
-      - "🔵@chillguy_vpn"
-      - "FREE-US-au-d30e2e"
-      - "🇺🇸US_3_@Surfboardv2ray"
-      - "FREE-US-au-0a1d69"
-      - "vless-1827152587"
-      - "VLESS-3686ms-318"
-      - "🇺🇸US_30_@Surfboardv2ray"
-      - "🇺🇸US_4_@Surfboardv2ray"
-      - "🇺🇸US_1_@Surfboardv2ray"
-      - "VLESS-234ms-043"
-      - "@SylphNet | 1405-09-19 #195"
-      - "VMESS-240ms-044"
-      - "ProxyRift 1608"
-      - "VLESS-265ms-047"
-      - "@SylphNet | 1405-09-19 #13"
-      - "VMESS-577ms-169"
-      - "ProxyRift 1856"
-      - "hysteria2-2062910528"
-      - "@SylphNet | 1405-09-19 #33"
-      - "FREE-US-au-d82b83"
-      - "@SylphNet | 1405-09-19 #69"
-      - "FREE-US-au-f6fd97"
-      - "FREE-US-au-e73608"
-      - "FREE-US-au-a27e6a"
+      - "🇺🇸 153 - US - VMess - 48111"
+      - "ProxyRift 376"
+      - "ProxyRift 1711"
+      - "By EbraSha 🦈"
+      - "🇺🇸 65 - US - VMess/WS - 20244"
+      - "ProxyRift 1535"
       - "FREE-US-au-915d05"
-      - "ProxyRift 1866"
-      - "@SylphNet | 1405-09-19 #36"
-      - "@SylphNet | 1405-09-19 #82"
-      - "@SylphNet | 1405-09-19 #103"
-      - "hysteria2-1827145430"
-      - "@SylphNet | 1405-09-19 #26"
-      - "@SylphNet | 1405-09-19 #9"
-      - "VLESS-332ms-054"
-      - "ProxyRift 616"
-      - "ProxyRift 1091"
-      - "ProxyRift 562"
-      - "hysteria2-1903638912"
-      - "hysteria2-2049997487"
-      - "@SylphNet | 1405-09-19 #19"
-      - "ProxyRift 312"
-      - "vmess-1958499671"
-      - "@SylphNet | 1405-09-19 #24"
-      - "VLESS-394ms-072"
-      - "ProxyRift 556"
-      - "hysteria2-1854026574"
-      - "hysteria2-2068133692"
-      - "VLESS-386ms-065"
-      - "🇩🇪 113 - DE - VMess/WS - 7777"
-      - "vless-2066778767"
-      - "hysteria2-2071804311"
-      - "@SylphNet | 1405-09-19 #41"
-      - "@SylphNet | 1405-09-19 #10"
-      - "ProxyRift 1107"
-      - "@SylphNet | 1405-09-19 #30"
-      - "VLESS-391ms-070"
-      - "کانفیگ"
-      - "hysteria2-1827145246"
-      - "VLESS-405ms-079"
-      - "@SylphNet | 1405-09-19 #20"
-      - "@SylphNet | 1405-09-19 #7"
-      - "vless-1827150799"
-      - "VMESS-401ms-076"
-      - "VLESS-425ms-095"
-      - "@SylphNet | 1405-09-19 #29"
-      - "vless-1827153253"
-      - "@SylphNet | 1405-09-19 #63"
-      - "TROJAN-427ms-096"
-      - "@SylphNet | 1405-09-19 #5"
-      - "@SylphNet | 1405-09-19 #14"
-      - "🇨🇦241145 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "VLESS-420ms-091"
-      - "VLESS-392ms-071"
-      - "@SylphNet | 1405-09-19 #21"
-      - "@SylphNet | 1405-09-19 #50"
-      - "hysteria2-2071819597"
-      - "🏳 XX | 🔴2067ms | ermaozi-212"
-      - "VLESS-432ms-100"
-      - "FREE-CH-au-9fab88"
-      - "VLESS-421ms-092"
-      - "VLESS-424ms-094"
-      - "vless-1827154832"
-      - "VLESS-444ms-109"
-      - "VLESS-490ms-127"
-      - "@SylphNet | 1405-09-19 #201"
-      - "@SylphNet | 1405-09-19 #18"
-      - "VLESS-449ms-112"
-      - "ProxyRift 1550"
-      - "ProxyRift 1176"
-      - "🇸🇪 瑞典_01 - v2raydog.com"
-      - "VLESS-457ms-115"
-      - "Channel : @Daily_Configs"
-      - "@SylphNet | 1405-09-19 #61"
-      - "VLESS-485ms-124"
-      - "ProxyRift 1303"
-      - "🇺🇸"
-      - "ProxyRift 1143"
-      - "vless-2040427848"
-      - "@SylphNet | 1405-09-19 #16"
-      - "ProxyRift 1776"
-      - "VLESS-515ms-143"
-      - "VLESS-596ms-176"
-      - "VLESS-477ms-120"
-      - "VLESS-837ms-225"
-      - "VLESS-7098ms-343"
-      - "@SylphNet | 1405-09-19 #107"
-      - "VLESS-603ms-178"
-      - "@SylphNet | 1405-09-19 #11"
-      - "VLESS-586ms-173"
-      - "vless-1827151292"
-      - "TROJAN-624ms-183"
-      - "ProxyRift 1270"
-      - "VMESS-566ms-166"
-      - "@SylphNet | 1405-09-19 #25"
-      - "VLESS-690ms-204"
-      - "🇺🇸 美国 | USA 3"
-      - "🇧🇾 BY_15"
-      - "ProxyRift 1451"
-      - "ProxyRift 1398"
-      - "ProxyRift 1121"
-      - "@SylphNet | 1405-09-19 #117"
-      - "ProxyRift 1851"
-      - "VLESS-502ms-138"
-      - "TROJAN-800ms-219"
-      - "TROJAN-629ms-186"
-      - "vmess-1958678634"
-      - "VLESS-518ms-145"
-      - "@SylphNet | 1405-09-19 #118"
-      - "VLESS-469ms-117"
-      - "ProxyRift 1228"
-      - "ProxyRift 1434"
-      - "ProxyRift 598"
-      - "VLESS-512ms-142"
-      - "ProxyRift 1297"
-      - "ProxyRift 1300"
-      - "VLESS-1254ms-264"
-      - "@SylphNet | 1405-09-19 #120"
-      - "ProxyRift 1153"
-      - "ProxyRift 1586"
-      - "VLESS-737ms-212"
-      - "VLESS-523ms-148"
-      - "@SylphNet | 1405-09-19 #127"
-      - "🇺🇸 美国 | USA 5"
-      - "BIN ✓ verified 10.12 11:12 UTC · VLESS 5"
-      - "VLESS-532ms-149"
-      - "@SylphNet | 1405-09-19 #64"
-      - "VLESS-1485ms-272"
-      - "VLESS-582ms-171"
-      - "ProxyRift 1726"
-      - "VLESS-550ms-161"
-      - "@SylphNet | 1405-09-19 #167"
-      - "VLESS-1585ms-277"
-      - "ProxyRift 1528"
-      - "YFZ"
-      - "@SylphNet | 1405-09-19 #123"
-      - "VLESS-670ms-199"
-      - "hysteria2-1901880718"
-      - "hysteria2-2068862816"
-      - "vless-1950427481"
-      - "VMESS-550ms-160"
+      - "FREE-US-au-f6fd97"
+      - "FREE-US-au-a27e6a"
+      - "FREE-US-au-e73608"
+      - "🔑 025 🇺🇸 Bounty VPN | @vless_bounty_bot"
+      - "FREE-US-au-d82b83"
+      - "ProxyRift 1371"
+      - "ProxyRift 398"
+      - "ProxyRift 1234"
+      - "By EbraSha 🧿"
+      - "ProxyRift 1250"
+      - "ProxyRift 1467"
+      - "🇺🇸182644"
+      - "🆔ar14n24b 🔒 VL-TCP- ❔ XX 47ms"
+      - "US 🇺🇸 | @Raydikalx | DDAF10"
+      - "vmess-2081189482"
+      - "ProxyRift 1217"
+      - "🔑 070 🇺🇸 Bounty VPN | @vless_bounty_bot"
+      - "ProxyRift 163"
+      - "ProxyRift 414"
+      - "By EbraSha 🪐"
+      - "ProxyRift 077"
+      - "FREE-US-au-0a1d69"
+      - "ProxyRift 004"
+      - "ProxyRift 1149"
+      - "ProxyRift 192"
+      - "ProxyRift 389"
+      - "ProxyRift 032"
       - "ProxyRift 1314"
-      - "ProxyRift 1864"
-      - "ProxyRift 1348"
-      - "VMESS-698ms-207"
-      - "@SylphNet | 1405-09-19 #3"
-      - "ProxyRift 1487"
-      - "TROJAN-589ms-174"
-      - "VLESS-666ms-197"
-      - "VLESS-734ms-210"
-      - "ProxyRift 1368"
-      - "VLESS-1445ms-269"
-      - "ProxyRift 1498"
-      - "hysteria2-1827145136"
-      - "🇫🇷 法国 | FRA 2"
-      - "vmess-1827158786"
+      - "vmess-1961344249"
+      - "ProxyRift 010"
+      - "ProxyRift 104"
+      - "vmess-1975435113"
+      - "vmess-1975435120"
+      - "ProxyRift 378"
+      - "FREE-US-au-c3f311"
+      - "ProxyRift 447"
+      - "ProxyRift 1701"
+      - "ProxyRift 029"
+      - "vless-1854004025"
+      - "ProxyRift 365"
+      - "ProxyRift 141"
+      - "ProxyRift 209"
+      - "ProxyRift 383"
+      - "ProxyRift 155"
+      - "ProxyRift 366"
+      - "ProxyRift 394"
+      - "ProxyRift 033"
+      - "ProxyRift 409"
+      - "ProxyRift 1254"
+      - "ProxyRift 174"
+      - "ProxyRift 105"
+      - "ProxyRift 031"
+      - "ProxyRift 385"
+      - "ProxyRift 395"
+      - "ProxyRift 205"
+      - "ProxyRift 382"
+      - "ProxyRift 1298"
+      - "ProxyRift 078"
+      - "ProxyRift 560"
+      - "ProxyRift 1327"
+      - "ProxyRift 030"
+      - "ProxyRift 093"
+      - "ProxyRift 1133"
+      - "ProxyRift 028"
+      - "FREE-US-au-652b48"
+      - "FREE-US-au-d30e2e"
+      - "ProxyRift 081"
+      - "ProxyRift 377"
+      - "ProxyRift 388"
+      - "FREE-CA-au-db073b"
+      - "ProxyRift 1177"
+      - "FREE-CA-au-baa780"
+      - "ProxyRift 1129"
+      - "ProxyRift 1229"
+      - "ProxyRift 1681"
+      - "ProxyRift 142"
+      - "ProxyRift 006"
+      - "🏁RELAY-188.114.99.137-0411"
+      - "vless-2127756569"
+      - "⚡08"
+      - "FREE-US-au-745f50"
+      - "ProxyRift 016"
+      - "ProxyRift 140"
+      - "ProxyRift 399"
+      - "ProxyRift 561"
+      - "ProxyRift 023"
+      - "Channel id: @ConfigV2RayNG 🇺🇸"
+      - "ProxyRift 1309"
+      - "ProxyRift 1610"
+      - "ProxyRift 459"
+      - "ProxyRift 413"
+      - "ProxyRift 094"
+      - "vless-1853340594"
+      - "ProxyRift 1158"
+      - "ProxyRift 452"
+      - "ProxyRift 1616"
+      - "ProxyRift 1566"
+      - "ProxyRift 533"
+      - "ProxyRift 1624"
+      - "By EbraSha 🥷"
+      - "🏁RELAY-172.67.190.164-0414"
+      - "ProxyRift 1209"
+      - "trojan-2074052222"
+      - "ProxyRift 1473"
+      - "ProxyRift 1644"
+      - "🇰🇷 27 - KR - VMess - 800"
+      - "ProxyRift 1462"
+      - "ProxyRift 1779"
+      - "ProxyRift 1495"
+      - "ProxyRift 1573"
+      - "vless-2134265202"
+      - "ProxyRift 1207"
+      - "ProxyRift 631"
+      - "ProxyRift 1494"
+      - "ProxyRift 605"
+      - "🇺🇸US-🚀@VPNine1"
+      - "By EbraSha 🩸"
+      - "By EbraSha 🛸"
+      - "ProxyRift 1428"
+      - "ProxyRift 757"
+      - "By EbraSha 📱"
+      - "ProxyRift 665"
+      - "ProxyRift 1489"
+      - "By EbraSha 📱-2"
+      - "ProxyRift 217"
+      - "ProxyRift 952"
+      - "ProxyRift 1653"
+      - "ProxyRift 1128"
+      - "ProxyRift 116"
+      - "ProxyRift 567"
+      - "vmess-1961366598"
+      - "ProxyRift 360"
+      - "ProxyRift 730"
+      - "ProxyRift 137"
+      - "ProxyRift 172"
+      - "ProxyRift 1435"
+      - "ProxyRift 129"
+      - "ProxyRift 453"
+      - "ProxyRift 1147"
+      - "ProxyRift 035"
+      - "vless-2144906989"
+      - "vmess-1960827265"
+      - "vless-2136763175"
+      - "🇦🇪AE-🚀@VPNine1"
+      - "ProxyRift 120"
+      - "vmess-2144723644"
+      - "ProxyRift 660"
+      - "vmess-1971566610"
+      - "ProxyRift 1283"
+      - "vless-2125092898"
+      - "ProxyRift 466"
+      - "ProxyRift 1416"
+      - "ProxyRift 170"
+      - "🇫🇷 27 - FR - VMess/TLS - 1270"
+      - "vless-2121641934"
+      - "YFZ"
+      - "ProxyRift 034"
+      - "تو"
+      - "@V2ray_Alpha🦣"
+      - "ProxyRift 679"
+      - "ProxyRift 675"
+      - "ProxyRift 1222"
+      - "ProxyRift 1281"
+      - "🇻🇳[www.v2nodes.com] vless-VN-1... #1"
+      - "🇫🇷 58 - FR - VMess/TLS - 1270"
+      - "FREE-CH-au-9fab88"
+      - "ProxyRift 1500"
+      - "🇫🇷 24 - FR - VMess/TLS - 1270"
+      - "ProxyRift 1361"
+      - "🇫🇷 49 - FR - VMess/TLS - 1270"
+      - "🇫🇷 36 - FR - VMess/TLS - 1270"
+      - "ProxyRift 1181"
+      - "Tel-@ProxyMtAlpha🥚"
+      - "ProxyRift 1146"
+      - "🇳🇱"
+      - "vless-1853341188"
+      - "ProxyRift 680"
+      - "EPODONIOS"
+      - "ProxyRift 1253"
+      - "ProxyRift 1464"
+      - "ProxyRift 1279"
+      - "ProxyRift 1588"
+      - "ProxyRift 154"
+      - "ProxyRift 1003"
+      - "ProxyRift 1156"
+      - "vless-2115525283"
+      - "ProxyRift 182"
+      - "ProxyRift 358"
+      - "vless-2109237940"
+      - "ProxyRift 1414"
+      - "🇫🇷 71 - FR - VMess/TLS - 1270"
+      - "ProxyRift 193"
+      - "📲13@oneclickvpnkeys"
 rule-providers:
   LocalAreaNetwork:
     type: http
